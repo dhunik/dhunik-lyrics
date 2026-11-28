@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "t",
   "type": "artist",
-  "updated_at": "2026-11-25T15:17:51.125Z",
+  "updated_at": "2026-11-28T17:57:49.608Z",
   "entries": [
     {
       "hash": "72ce412d04be9dca",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-25T15:17:42.368Z"
+    },
+    {
+      "hash": "eec736389e855eb8",
+      "track": "L'italiano",
+      "artist": "Toto Cutugno",
+      "album": "L'Italiano",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-11-28T17:57:44.667Z"
     }
   ]
 }
