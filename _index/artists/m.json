@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-11-27T08:57:53.284Z",
+  "updated_at": "2026-11-28T18:28:05.008Z",
   "entries": [
     {
-      "hash": "e5fee3a2a031570b",
-      "track": "Rabba Mereya",
-      "artist": "Mudassar Aziz, Vishal Mishra",
-      "album": "Mere Husband Ki Biwi",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-27T08:57:19.393Z"
+      "hash": "93c69ae31e1c0940",
+      "track": "Keh Do Na (Acoustic)",
+      "artist": "MusicByGaurav",
+      "album": "Keh Do Na (Acoustic)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-11-28T18:26:40.138Z"
     }
   ]
 }
