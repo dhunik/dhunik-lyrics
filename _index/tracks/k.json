@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "track",
-  "updated_at": "2026-11-26T15:30:27.726Z",
+  "updated_at": "2026-11-28T18:28:05.012Z",
   "entries": [
     {
-      "hash": "06fcd49fda9e26cc",
-      "track": "Kaha Se",
-      "artist": "Bintu Pabra, Shiva Choudhary, Pranjal Dahiya, Sihag Muzik",
-      "album": "Kaha Se",
+      "hash": "93c69ae31e1c0940",
+      "track": "Keh Do Na (Acoustic)",
+      "artist": "MusicByGaurav",
+      "album": "Keh Do Na (Acoustic)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T09:58:46.567Z"
-    },
-    {
-      "hash": "6c15ef453d01d65b",
-      "track": "Kaali Gaadi",
-      "artist": "Amit Saini Rohtakiya",
-      "album": "Kaali Gaadi",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-26T10:03:23.699Z"
-    },
-    {
-      "hash": "620d415a05a127ed",
-      "track": "Kala Chashma",
-      "artist": "Amar Arshi, Badshah, Neha Kakkar - Baar Baar Dekho",
-      "album": "Baar Baar Dekho",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T15:30:24.678Z"
+      "cached_at": "2026-11-28T18:26:40.138Z"
     }
   ]
 }
