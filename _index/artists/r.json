@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-11-29T11:50:36.569Z",
+  "updated_at": "2026-11-29T12:11:33.968Z",
   "entries": [
     {
-      "hash": "76225f1e4030d983",
-      "track": "Woh Lamhe Woh Baatein (Lofi Flip)",
-      "artist": "Atif Aslam, Mithoon, Roop Kumar Rathod, VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "hash": "58fe3a89c5d67149",
+      "track": "Jhol",
+      "artist": "Revel",
+      "album": "Jhol",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-29T11:50:13.706Z"
+      "cached_at": "2026-11-29T12:10:25.826Z"
     }
   ]
 }
