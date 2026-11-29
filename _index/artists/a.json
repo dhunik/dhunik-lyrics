@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-11-29T11:19:44.699Z",
+  "updated_at": "2026-11-29T11:50:36.564Z",
   "entries": [
     {
-      "hash": "c7ea73c8be3e40c3",
-      "track": "Libas",
-      "artist": "Arnab Dutta, Siddharth Hazarika",
-      "album": "Suspense",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-29T10:59:09.371Z"
-    },
-    {
-      "hash": "15431df0338d579f",
-      "track": "Kyu Hua Reloaded",
-      "artist": "Arijit Singh, Sweta Bhatt, Ramji Gulati",
-      "album": "Kyu Hua Reloaded",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-29T11:19:41.553Z"
+      "hash": "76225f1e4030d983",
+      "track": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "artist": "Atif Aslam, Mithoon, Roop Kumar Rathod, VIBIE",
+      "album": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-11-29T11:50:13.706Z"
     }
   ]
 }
