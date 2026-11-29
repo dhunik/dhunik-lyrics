@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-11-29T10:37:21.539Z",
+  "updated_at": "2026-11-29T10:59:25.615Z",
   "entries": [
     {
-      "hash": "5ad8a064f6ba8e57",
-      "track": "Gazab Ka Hain Yeh Din",
-      "artist": "Arijit Singh, Amaal Mallik",
-      "album": "Sanam Re",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-27T21:15:58.808Z"
-    },
-    {
-      "hash": "9860f06c08c2a182",
-      "track": "Kyu Hua (Male)",
-      "artist": "Arijit Singh, Arjuna Harjai",
-      "album": "Titoo MBA",
-      "has_synced": true,
+      "hash": "c7ea73c8be3e40c3",
+      "track": "Libas",
+      "artist": "Arnab Dutta, Siddharth Hazarika",
+      "album": "Suspense",
+      "has_synced": false,
       "has_plain": true,
-      "cached_at": "2026-11-29T10:37:20.050Z"
+      "cached_at": "2026-11-29T10:59:09.371Z"
     }
   ]
 }
