@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-11-27T06:39:54.675Z",
+  "updated_at": "2026-11-29T11:54:12.159Z",
   "entries": [
     {
-      "hash": "a6ea0ae71b68fdcd",
-      "track": "Gone Girl",
-      "artist": "Badshah, Payal Dev - Gone Girl",
-      "album": "Gone Girl",
+      "hash": "544af038f40db3d2",
+      "track": "Yeh Raaten Yeh Mausam - Lofi",
+      "artist": "Asha Bhosle, Kishore Kumar, Pratik Gadre",
+      "album": "Kishore Da Romantic (Lofi Mix)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T16:03:40.052Z"
-    },
-    {
-      "hash": "60e147dce7ea0a7f",
-      "track": "Sajna, Say Yes To The Dress",
-      "artist": "Badshah, Payal Dev - Sajna, Say Yes To The Dress",
-      "album": "Sajna, Say Yes To The Dress",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T16:10:33.371Z"
-    },
-    {
-      "hash": "5c273550af66d69e",
-      "track": "SAWARE",
-      "artist": "ARIJIT SINGH, PRITAM, AMITABH BHATTACHARYA",
-      "album": "PHANTOM",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-27T06:39:53.095Z"
+      "cached_at": "2026-11-29T11:53:52.558Z"
     }
   ]
 }
