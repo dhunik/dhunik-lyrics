@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-11-27T21:16:11.087Z",
+  "updated_at": "2026-11-29T10:37:21.539Z",
   "entries": [
     {
       "hash": "5ad8a064f6ba8e57",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-27T21:15:58.808Z"
+    },
+    {
+      "hash": "9860f06c08c2a182",
+      "track": "Kyu Hua (Male)",
+      "artist": "Arijit Singh, Arjuna Harjai",
+      "album": "Titoo MBA",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-11-29T10:37:20.050Z"
     }
   ]
 }
