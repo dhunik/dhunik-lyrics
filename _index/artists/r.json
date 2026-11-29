@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-11-29T12:11:33.968Z",
+  "updated_at": "2026-11-29T12:13:04.009Z",
   "entries": [
     {
-      "hash": "58fe3a89c5d67149",
-      "track": "Jhol",
-      "artist": "Revel",
-      "album": "Jhol",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-29T12:10:25.826Z"
+      "hash": "9d6b464d2b2eb63c",
+      "track": "Mann Ki Lagan - LoFi Mix",
+      "artist": "Knockwell, Rahat Fateh Ali Khan",
+      "album": "Mann Ki Lagan - LoFi Mix",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-11-29T12:12:48.283Z"
     }
   ]
 }
