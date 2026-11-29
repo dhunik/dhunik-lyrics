@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-11-26T09:47:20.861Z",
+  "updated_at": "2026-11-29T11:33:25.776Z",
   "entries": [
     {
-      "hash": "2a0b53520a91b755",
-      "track": "One Two Three Four (Get On The Dance Floor)",
-      "artist": "Vishal-Shekhar, Vishal Dadlani, Hamsika Iyer",
-      "album": "Chennai Express",
+      "hash": "9817e980ee451766",
+      "track": "Tum Kyu Chale Ate Ho (Lofi)",
+      "artist": "Vicky Singh",
+      "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T09:47:04.872Z"
+      "cached_at": "2026-11-29T11:30:53.778Z"
     }
   ]
 }
