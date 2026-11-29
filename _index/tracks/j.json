@@ -2,52 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "track",
-  "updated_at": "2026-11-17T17:24:35.914Z",
+  "updated_at": "2026-11-29T12:11:33.967Z",
   "entries": [
     {
-      "hash": "b8022fcf5614e7e2",
-      "track": "Jaana Samjho Na",
-      "artist": "Aditya Rikhari, Tulsi Kumar",
-      "album": "null",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-10-22T15:11:12.088Z"
-    },
-    {
-      "hash": "f32cde2c348c479c",
-      "track": "Jaaniya",
-      "artist": "Chirantan Bhatt, Siddharth Basrur",
-      "album": "Haunted",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-01T07:40:44.080Z"
-    },
-    {
-      "hash": "a3a9c64f8cc0d589",
-      "track": "Jaadu Teri Nazar",
-      "artist": "Udit Narayan",
-      "album": "Rough Guide to Bollywood: The Glitz, The Glamour, The Soundtrack",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-06T19:46:35.947Z"
-    },
-    {
-      "hash": "936a1b6b74395bc1",
-      "track": "Jaiye Sajana (From \"Dhurandhar The Revenge\")",
-      "artist": "Shashwat Sachdev, Jasmine Sandlas, Satinder Sartaaj",
-      "album": "Dhurandhar The Revenge",
+      "hash": "58fe3a89c5d67149",
+      "track": "Jhol",
+      "artist": "Revel",
+      "album": "Jhol",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-14T15:09:32.898Z"
-    },
-    {
-      "hash": "1800206f522c8a6e",
-      "track": "Jackpot",
-      "artist": "Cheema Y, Gur Sidhu",
-      "album": "Bermuda Triangle",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-17T17:24:29.835Z"
+      "cached_at": "2026-11-29T12:10:25.826Z"
     }
   ]
 }
