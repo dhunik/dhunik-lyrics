@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "y",
   "type": "track",
-  "updated_at": "2026-11-21T16:33:12.387Z",
+  "updated_at": "2026-11-29T11:54:12.152Z",
   "entries": [
     {
-      "hash": "7894a06585d4a935",
-      "track": "Ya Ali",
-      "artist": "Pritam, Zubeen Garg - Gangster",
-      "album": "Gangster",
+      "hash": "544af038f40db3d2",
+      "track": "Yeh Raaten Yeh Mausam - Lofi",
+      "artist": "Asha Bhosle, Kishore Kumar, Pratik Gadre",
+      "album": "Kishore Da Romantic (Lofi Mix)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-20T05:15:39.830Z"
-    },
-    {
-      "hash": "0324e998d5048da5",
-      "track": "Yaara",
-      "artist": "Arnab Dutta",
-      "album": "1921 (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-20T13:51:10.580Z"
-    },
-    {
-      "hash": "07898cc3ff2c8b0f",
-      "track": "Yeh Aaina",
-      "artist": "Shreya Ghoshal",
-      "album": "Kabir Singh",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-21T16:33:08.872Z"
+      "cached_at": "2026-11-29T11:53:52.558Z"
     }
   ]
 }
