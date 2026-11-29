@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-11-26T08:37:25.625Z",
+  "updated_at": "2026-11-29T11:50:36.569Z",
   "entries": [
     {
-      "hash": "2fe07f240cba1cbb",
-      "track": "Fillet Mignion",
-      "artist": "KR$NA, Seedhe Maut, Raftaar - Don't Try This At Home",
-      "album": "Don't Try This At Home",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-26T08:36:46.537Z"
+      "hash": "76225f1e4030d983",
+      "track": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "artist": "Atif Aslam, Mithoon, Roop Kumar Rathod, VIBIE",
+      "album": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-11-29T11:50:13.706Z"
     }
   ]
 }
