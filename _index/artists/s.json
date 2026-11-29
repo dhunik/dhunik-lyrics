@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-11-26T16:18:05.669Z",
+  "updated_at": "2026-11-29T11:19:45.322Z",
   "entries": [
     {
       "hash": "a1a5e7cffe8c369c",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-26T16:17:49.031Z"
+    },
+    {
+      "hash": "15431df0338d579f",
+      "track": "Kyu Hua Reloaded",
+      "artist": "Arijit Singh, Sweta Bhatt, Ramji Gulati",
+      "album": "Kyu Hua Reloaded",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-11-29T11:19:41.553Z"
     }
   ]
 }
