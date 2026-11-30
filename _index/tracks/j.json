@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "track",
-  "updated_at": "2026-11-29T12:11:33.967Z",
+  "updated_at": "2026-11-30T05:49:01.886Z",
   "entries": [
     {
-      "hash": "58fe3a89c5d67149",
-      "track": "Jhol",
-      "artist": "Revel",
-      "album": "Jhol",
+      "hash": "e7ed526d60751d6d",
+      "track": "Jaata Hai Tujh Tak",
+      "artist": "Pritam, Nikhil D'souza",
+      "album": "Murder 3",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-29T12:10:25.826Z"
+      "has_plain": true,
+      "cached_at": "2026-11-30T05:48:07.483Z"
     }
   ]
 }
