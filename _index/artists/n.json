@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-11-26T15:18:26.738Z",
+  "updated_at": "2026-11-30T05:49:01.892Z",
   "entries": [
     {
-      "hash": "33eb7261c04bf12e",
-      "track": "Ki Honda Pyaar (Neha Kakkar Version)",
-      "artist": "Neha Kakkar, Vishal Mishra",
-      "album": "Jabariya Jodi",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-24T06:37:58.054Z"
-    },
-    {
-      "hash": "f4626932833511aa",
-      "track": "Saiyyan",
-      "artist": "Kailash Kher, Paresh Kamath, Naresh Kamath",
-      "album": "Teri Deewani",
+      "hash": "e7ed526d60751d6d",
+      "track": "Jaata Hai Tujh Tak",
+      "artist": "Pritam, Nikhil D'souza",
+      "album": "Murder 3",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-11-24T20:13:20.726Z"
-    },
-    {
-      "hash": "cd7fb1a3e0c317e6",
-      "track": "Aavan Jaavan",
-      "artist": "Pritam, Arijit Singh, Nikhita Gandhi, Amitabh Bhattacharya - WAR 2",
-      "album": "WAR 2",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T15:18:25.161Z"
+      "cached_at": "2026-11-30T05:48:07.483Z"
     }
   ]
 }
