@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-11-29T11:54:12.159Z",
+  "updated_at": "2026-11-30T05:49:01.889Z",
   "entries": [
     {
-      "hash": "544af038f40db3d2",
-      "track": "Yeh Raaten Yeh Mausam - Lofi",
-      "artist": "Asha Bhosle, Kishore Kumar, Pratik Gadre",
-      "album": "Kishore Da Romantic (Lofi Mix)",
+      "hash": "e7ed526d60751d6d",
+      "track": "Jaata Hai Tujh Tak",
+      "artist": "Pritam, Nikhil D'souza",
+      "album": "Murder 3",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-29T11:53:52.558Z"
+      "has_plain": true,
+      "cached_at": "2026-11-30T05:48:07.483Z"
     }
   ]
 }
