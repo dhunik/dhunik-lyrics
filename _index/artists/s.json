@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-11-30T05:49:13.083Z",
+  "updated_at": "2026-11-30T08:39:06.498Z",
   "entries": [
     {
       "hash": "a1a5e7cffe8c369c",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-11-30T05:49:04.793Z"
+    },
+    {
+      "hash": "b3b6609e32de3621",
+      "track": "Galliyan (Unplugged)",
+      "artist": "Ankit Tiwari, Shraddha Kapoor - Ek Villain",
+      "album": "Best of Bollywood March",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-11-30T08:39:02.046Z"
     }
   ]
 }
