@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-01T04:09:08.230Z",
+  "updated_at": "2026-12-01T04:11:36.215Z",
   "entries": [
     {
       "hash": "e7ed526d60751d6d",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T04:09:06.838Z"
+    },
+    {
+      "hash": "569dcbc098f3ac57",
+      "track": "Chahun Main Ya Naa",
+      "artist": "Palak Muchhal, Arijit Singh",
+      "album": "Aashiqui 2",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:11:32.792Z"
     }
   ]
 }
