@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "track",
-  "updated_at": "2026-11-30T05:49:01.886Z",
+  "updated_at": "2026-12-01T06:20:26.534Z",
   "entries": [
     {
-      "hash": "e7ed526d60751d6d",
-      "track": "Jaata Hai Tujh Tak",
-      "artist": "Pritam, Nikhil D'souza",
-      "album": "Murder 3",
+      "hash": "970791f46429816c",
+      "track": "Jiya Dhadak Dhadak Jaye (Trending Version)",
+      "artist": "Rahat Fateh Ali Khan, Rohail Hyatt, Faisal Rafi, Sayeed Quadri",
+      "album": "Jiya Dhadak Dhadak Jaye (Trending Version)",
       "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-30T05:48:07.483Z"
+      "has_plain": false,
+      "cached_at": "2026-12-01T06:16:03.284Z"
     }
   ]
 }
