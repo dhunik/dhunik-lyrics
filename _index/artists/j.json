@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-01T07:14:59.476Z",
+  "updated_at": "2026-12-01T08:21:03.172Z",
   "entries": [
     {
-      "hash": "24e68197156d1999",
-      "track": "Soni Soni (From \"Ishq Vishk Rebound\")",
-      "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli",
-      "album": "Soni Soni (From \"Ishq Vishk Rebound\")",
+      "hash": "a944bed1ff3c93a6",
+      "track": "Gilehriyaan",
+      "artist": "Jonita Gandhi",
+      "album": "Dangal",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T07:12:12.867Z"
+      "cached_at": "2026-12-01T08:17:12.419Z"
     }
   ]
 }
