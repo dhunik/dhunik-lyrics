@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "t",
   "type": "artist",
-  "updated_at": "2026-12-01T04:09:00.174Z",
+  "updated_at": "2026-12-01T09:51:42.589Z",
   "entries": [
     {
       "hash": "72ce412d04be9dca",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T04:08:56.517Z"
+    },
+    {
+      "hash": "38d169a5efe3b376",
+      "track": "The Last Talk",
+      "artist": "The Singh",
+      "album": "The Last Talk",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-01T09:51:40.060Z"
     }
   ]
 }
