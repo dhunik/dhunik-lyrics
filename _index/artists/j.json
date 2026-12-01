@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-11-28T08:31:52.516Z",
+  "updated_at": "2026-12-01T04:09:08.212Z",
   "entries": [
     {
       "hash": "7e3d1ff7e305772e",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-28T08:31:46.022Z"
+    },
+    {
+      "hash": "3e50ec21a8aebc0c",
+      "track": "Kaabil Hoon",
+      "artist": "Jubin Nautiyal, Palak Muchhal",
+      "album": "Kaabil",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:09:06.838Z"
     }
   ]
 }
