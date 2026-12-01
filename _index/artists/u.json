@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "u",
   "type": "artist",
-  "updated_at": "2026-11-25T02:26:54.760Z",
+  "updated_at": "2026-12-01T09:25:58.196Z",
   "entries": [
     {
-      "hash": "ebcf21329e52f946",
-      "track": "Emaindhi Eevela",
-      "artist": "Udit Narayan",
-      "album": "Aadavari Matalaku Ardhalu Veruley",
+      "hash": "6b0dc3aaa8a1520e",
+      "track": "Tune Saath Jo Mera Chhoda",
+      "artist": "Udit Narayan, Raghav - Tere Naam",
+      "album": "Tere Naam",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-18T14:05:02.554Z"
-    },
-    {
-      "hash": "8a268bc9a037dd76",
-      "track": "Anbae Peranbae",
-      "artist": "Yuvan Shankar Raja, Sid Sriram, Shreya Ghoshal, Uma Devi",
-      "album": "NGK (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-25T02:26:44.139Z"
+      "cached_at": "2026-12-01T09:22:45.003Z"
     }
   ]
 }
