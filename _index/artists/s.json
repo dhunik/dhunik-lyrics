@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-01T07:47:35.016Z",
+  "updated_at": "2026-12-01T07:57:53.920Z",
   "entries": [
     {
       "hash": "e6e7102405c3a8ea",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T07:44:01.310Z"
+    },
+    {
+      "hash": "36ec7fd28c12bc6c",
+      "track": "Mere Samnewali Khidki Mein",
+      "artist": "Sanam",
+      "album": "Mere Samnewali Khidki Mein",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T07:57:52.378Z"
     }
   ]
 }
