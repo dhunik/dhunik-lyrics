@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-12-01T06:20:26.536Z",
+  "updated_at": "2026-12-01T07:14:59.478Z",
   "entries": [
     {
-      "hash": "970791f46429816c",
-      "track": "Jiya Dhadak Dhadak Jaye (Trending Version)",
-      "artist": "Rahat Fateh Ali Khan, Rohail Hyatt, Faisal Rafi, Sayeed Quadri",
-      "album": "Jiya Dhadak Dhadak Jaye (Trending Version)",
+      "hash": "24e68197156d1999",
+      "track": "Soni Soni (From \"Ishq Vishk Rebound\")",
+      "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli",
+      "album": "Soni Soni (From \"Ishq Vishk Rebound\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T06:16:03.284Z"
+      "cached_at": "2026-12-01T07:12:12.867Z"
     }
   ]
 }
