@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "track",
-  "updated_at": "2026-11-27T08:57:23.257Z",
+  "updated_at": "2026-12-01T08:09:53.625Z",
   "entries": [
     {
-      "hash": "0b5d53da705395d2",
-      "track": "Raat Ki Rani",
-      "artist": "Seedhe Maut - SHAKTI",
-      "album": "SHAKTI",
+      "hash": "6c055260a3b93f71",
+      "track": "Rehna Kol (From \"Loveyapa\")",
+      "artist": "Tanishk Bagchi, Jubin Nautiyal, Zahrah S Khan, Mellow D",
+      "album": "Rehna Kol (From \"Loveyapa\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T08:29:37.785Z"
-    },
-    {
-      "hash": "037c7343a2fc1b92",
-      "track": "Ramayan Ka Saar",
-      "artist": "Masoom Sharma",
-      "album": "Ramayan Ka Saar",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T16:01:58.147Z"
-    },
-    {
-      "hash": "e5fee3a2a031570b",
-      "track": "Rabba Mereya",
-      "artist": "Mudassar Aziz, Vishal Mishra",
-      "album": "Mere Husband Ki Biwi",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-27T08:57:19.393Z"
+      "cached_at": "2026-12-01T08:06:13.286Z"
     }
   ]
 }
