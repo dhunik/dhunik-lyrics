@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "t",
   "type": "track",
-  "updated_at": "2026-12-01T04:14:45.748Z",
+  "updated_at": "2026-12-01T07:05:23.812Z",
   "entries": [
     {
-      "hash": "b3003b9940711df0",
-      "track": "Teri Meri Kahaani",
-      "artist": "Arijit Singh, Palak Muchhal",
-      "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
+      "hash": "0351baecf73a0985",
+      "track": "Teri Ore (Trending Version)",
+      "artist": "Rahat Fateh Ali Khan, Shreya Ghoshal",
+      "album": "Teri Ore (Trending Version)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T04:14:23.068Z"
+      "cached_at": "2026-12-01T07:03:53.556Z"
     }
   ]
 }
