@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "b",
   "type": "artist",
-  "updated_at": "2026-11-28T03:28:22.626Z",
+  "updated_at": "2026-12-01T04:09:02.812Z",
   "entries": [
     {
       "hash": "a6ea0ae71b68fdcd",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-28T03:28:19.376Z"
+    },
+    {
+      "hash": "2dae148b5b4b4c05",
+      "track": "Baarish Ki Jaaye",
+      "artist": "B Praak",
+      "album": "Word Music Series - Showcasing - \"Baarish\"",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:09:01.343Z"
     }
   ]
 }
