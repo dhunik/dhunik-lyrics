@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-01T04:11:36.219Z",
+  "updated_at": "2026-12-01T05:42:33.231Z",
   "entries": [
     {
-      "hash": "76225f1e4030d983",
-      "track": "Woh Lamhe Woh Baatein (Lofi Flip)",
-      "artist": "Atif Aslam, Mithoon, Roop Kumar Rathod, VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "hash": "cb0b767af9417dcf",
+      "track": "90s Special Mashup, Pt. 1",
+      "artist": "Various, Abhishek Raina, Anurag Ranga, Shreya Jain",
+      "album": "Greatest Hits Mashup",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-29T11:50:13.706Z"
-    },
-    {
-      "hash": "490203493536f718",
-      "track": "Tere Sang Yaara",
-      "artist": "Atif Aslam, Manoj Muntashir",
-      "album": "Rustom (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-30T08:39:10.947Z"
-    },
-    {
-      "hash": "569dcbc098f3ac57",
-      "track": "Chahun Main Ya Naa",
-      "artist": "Palak Muchhal, Arijit Singh",
-      "album": "Aashiqui 2",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T04:11:32.792Z"
+      "cached_at": "2026-12-01T05:42:07.712Z"
     }
   ]
 }
