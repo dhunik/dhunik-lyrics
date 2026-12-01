@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "l",
   "type": "track",
-  "updated_at": "2026-12-01T04:08:59.278Z",
+  "updated_at": "2026-12-01T04:11:44.895Z",
   "entries": [
     {
       "hash": "c7ea73c8be3e40c3",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T04:08:56.517Z"
+    },
+    {
+      "hash": "34b0a2088a5f51b9",
+      "track": "Lut Gaye (feat. Emraan Hashmi)",
+      "artist": "Jubin Nautiyal",
+      "album": "Lut Gaye",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:11:42.486Z"
     }
   ]
 }
