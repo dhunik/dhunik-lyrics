@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-01T05:47:21.375Z",
+  "updated_at": "2026-12-01T07:14:59.476Z",
   "entries": [
     {
-      "hash": "c68af41eb2cf0bca",
-      "track": "Tera Naam Liya - Reprise",
-      "artist": "JalRaj, Anuradha Paudwal",
-      "album": "Tera Naam Liya - Reprise",
+      "hash": "24e68197156d1999",
+      "track": "Soni Soni (From \"Ishq Vishk Rebound\")",
+      "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli",
+      "album": "Soni Soni (From \"Ishq Vishk Rebound\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T05:46:20.455Z"
+      "cached_at": "2026-12-01T07:12:12.867Z"
     }
   ]
 }
