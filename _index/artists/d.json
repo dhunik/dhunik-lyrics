@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-11-30T15:56:20.980Z",
+  "updated_at": "2026-12-01T07:14:59.473Z",
   "entries": [
     {
-      "hash": "6f01f86136ff4064",
-      "track": "Laembadgini",
-      "artist": "Diljit Dosanjh - Laembadgini",
-      "album": "Laembadgini",
+      "hash": "24e68197156d1999",
+      "track": "Soni Soni (From \"Ishq Vishk Rebound\")",
+      "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli",
+      "album": "Soni Soni (From \"Ishq Vishk Rebound\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T15:08:57.733Z"
-    },
-    {
-      "hash": "bf65164c2fe77212",
-      "track": "Thumkeshwari (From \"Bhediya\")",
-      "artist": "Sachin-Jigar, Rashmeet Kaur, Ash King, Divya Kumar",
-      "album": "Thumkeshwari (From \"Bhediya\")",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-27T21:14:33.725Z"
-    },
-    {
-      "hash": "062da37d9823624b",
-      "track": "White Flag (Radio Edit)",
-      "artist": "Dido",
-      "album": "White Flag",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-30T15:56:17.447Z"
+      "cached_at": "2026-12-01T07:12:12.867Z"
     }
   ]
 }
