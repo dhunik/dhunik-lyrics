@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-01T06:46:18.750Z",
+  "updated_at": "2026-12-01T07:36:22.880Z",
   "entries": [
     {
-      "hash": "86d74cbb365522e9",
-      "track": "DUS BAHANE",
-      "artist": "VISHAL-SHEKHAR, SHAAN, K.K.",
-      "album": "DUS",
+      "hash": "6b95ee9dcd884432",
+      "track": "Badan Pe Sitare",
+      "artist": "Sanam",
+      "album": "Badan Pe Sitare",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T06:42:43.597Z"
+      "cached_at": "2026-12-01T07:33:28.719Z"
     }
   ]
 }
