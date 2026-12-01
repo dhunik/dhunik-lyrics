@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "o",
   "type": "track",
-  "updated_at": "2026-11-30T08:38:38.246Z",
+  "updated_at": "2026-12-01T06:46:23.437Z",
   "entries": [
     {
       "hash": "2a0b53520a91b755",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-30T08:38:30.781Z"
+    },
+    {
+      "hash": "fefda12ca6a2aba1",
+      "track": "O Mere Sona Re Sona",
+      "artist": "Vishakha Mahore",
+      "album": "Retro Cool Vol.3",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T06:46:19.927Z"
     }
   ]
 }
