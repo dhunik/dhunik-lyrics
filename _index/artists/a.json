@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-01T07:43:59.747Z",
+  "updated_at": "2026-12-01T08:52:47.183Z",
   "entries": [
     {
-      "hash": "1d21763dd0b02773",
-      "track": "Yeh Raat Bheegi Bheegi",
-      "artist": "Lata Mangeshkar, Manna Dey, Sanam, Aishwarya Majmudar",
-      "album": "Bartender Mix",
+      "hash": "de35bee0cbdcd21c",
+      "track": "Tere Naam",
+      "artist": "Alka Yagnik - Tere Naam",
+      "album": "Tere Naam",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T07:40:15.263Z"
+      "cached_at": "2026-12-01T08:52:18.294Z"
     }
   ]
 }
