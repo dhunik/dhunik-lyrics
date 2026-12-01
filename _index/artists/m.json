@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-11-29T11:50:36.567Z",
+  "updated_at": "2026-12-01T04:08:59.383Z",
   "entries": [
     {
       "hash": "76225f1e4030d983",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-29T11:50:13.706Z"
+    },
+    {
+      "hash": "577b44e3ac5a1cbf",
+      "track": "Lut Gaye (From \"Lut Gaye\")",
+      "artist": "Jubin Nautiyal, Tanishk Bagchi, Manoj Muntashir",
+      "album": "World Music Day",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:08:56.517Z"
     }
   ]
 }
