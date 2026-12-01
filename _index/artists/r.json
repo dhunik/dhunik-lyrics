@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-12-01T04:14:21.372Z",
+  "updated_at": "2026-12-01T06:20:26.536Z",
   "entries": [
     {
-      "hash": "9d6b464d2b2eb63c",
-      "track": "Mann Ki Lagan - LoFi Mix",
-      "artist": "Knockwell, Rahat Fateh Ali Khan",
-      "album": "Mann Ki Lagan - LoFi Mix",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-29T12:12:48.283Z"
-    },
-    {
-      "hash": "b619a5ceb70c8959",
-      "track": "Tujh Mein Rab Dikhta Hai",
-      "artist": "Roop Kumar Rathod",
-      "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai",
+      "hash": "970791f46429816c",
+      "track": "Jiya Dhadak Dhadak Jaye (Trending Version)",
+      "artist": "Rahat Fateh Ali Khan, Rohail Hyatt, Faisal Rafi, Sayeed Quadri",
+      "album": "Jiya Dhadak Dhadak Jaye (Trending Version)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T04:14:19.003Z"
+      "cached_at": "2026-12-01T06:16:03.284Z"
     }
   ]
 }
