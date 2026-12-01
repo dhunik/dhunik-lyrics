@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "u",
   "type": "artist",
-  "updated_at": "2026-12-01T09:25:58.196Z",
+  "updated_at": "2026-12-01T09:35:36.251Z",
   "entries": [
     {
       "hash": "6b0dc3aaa8a1520e",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T09:22:45.003Z"
+    },
+    {
+      "hash": "901dd7ef6f02e290",
+      "track": "Kyo Kisi Ko",
+      "artist": "Udit Narayan - Tere Naam",
+      "album": "Tere Naam",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T09:35:34.153Z"
     }
   ]
 }
