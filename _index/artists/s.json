@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-01T07:36:22.880Z",
+  "updated_at": "2026-12-01T07:43:59.745Z",
   "entries": [
     {
-      "hash": "6b95ee9dcd884432",
-      "track": "Badan Pe Sitare",
-      "artist": "Sanam",
-      "album": "Badan Pe Sitare",
+      "hash": "1d21763dd0b02773",
+      "track": "Yeh Raat Bheegi Bheegi",
+      "artist": "Lata Mangeshkar, Manna Dey, Sanam, Aishwarya Majmudar",
+      "album": "Bartender Mix",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T07:33:28.719Z"
+      "cached_at": "2026-12-01T07:40:15.263Z"
     }
   ]
 }
