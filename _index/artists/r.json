@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-11-29T12:13:04.009Z",
+  "updated_at": "2026-12-01T04:14:21.372Z",
   "entries": [
     {
       "hash": "9d6b464d2b2eb63c",
@@ -12,6 +12,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2026-11-29T12:12:48.283Z"
+    },
+    {
+      "hash": "b619a5ceb70c8959",
+      "track": "Tujh Mein Rab Dikhta Hai",
+      "artist": "Roop Kumar Rathod",
+      "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T04:14:19.003Z"
     }
   ]
 }
