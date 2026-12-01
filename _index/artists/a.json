@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-01T05:50:32.734Z",
+  "updated_at": "2026-12-01T07:43:59.747Z",
   "entries": [
     {
-      "hash": "cb0b767af9417dcf",
-      "track": "90s Special Mashup, Pt. 1",
-      "artist": "Various, Abhishek Raina, Anurag Ranga, Shreya Jain",
-      "album": "Greatest Hits Mashup",
+      "hash": "1d21763dd0b02773",
+      "track": "Yeh Raat Bheegi Bheegi",
+      "artist": "Lata Mangeshkar, Manna Dey, Sanam, Aishwarya Majmudar",
+      "album": "Bartender Mix",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T05:42:07.712Z"
-    },
-    {
-      "hash": "a4a4671765157394",
-      "track": "Chaand Baaliyan",
-      "artist": "Aditya A",
-      "album": "Chaand Baaliyan",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T05:50:31.264Z"
+      "cached_at": "2026-12-01T07:40:15.263Z"
     }
   ]
 }
