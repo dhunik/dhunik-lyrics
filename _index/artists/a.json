@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-01T05:42:33.231Z",
+  "updated_at": "2026-12-01T05:50:32.734Z",
   "entries": [
     {
       "hash": "cb0b767af9417dcf",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T05:42:07.712Z"
+    },
+    {
+      "hash": "a4a4671765157394",
+      "track": "Chaand Baaliyan",
+      "artist": "Aditya A",
+      "album": "Chaand Baaliyan",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-01T05:50:31.264Z"
     }
   ]
 }
