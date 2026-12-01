@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-01T04:11:36.215Z",
+  "updated_at": "2026-12-01T04:14:45.752Z",
   "entries": [
     {
-      "hash": "e7ed526d60751d6d",
-      "track": "Jaata Hai Tujh Tak",
-      "artist": "Pritam, Nikhil D'souza",
-      "album": "Murder 3",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-30T05:48:07.483Z"
-    },
-    {
-      "hash": "f024206b9ef8d278",
-      "track": "Tum Hi Aana (From \"Marjaavaan\")",
-      "artist": "Payal Dev, Jubin Nautiyal",
-      "album": "Tum Hi Aana (From \"Marjaavaan\")",
+      "hash": "b3003b9940711df0",
+      "track": "Teri Meri Kahaani",
+      "artist": "Arijit Singh, Palak Muchhal",
+      "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-30T08:39:08.682Z"
-    },
-    {
-      "hash": "3e50ec21a8aebc0c",
-      "track": "Kaabil Hoon",
-      "artist": "Jubin Nautiyal, Palak Muchhal",
-      "album": "Kaabil",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T04:09:06.838Z"
-    },
-    {
-      "hash": "569dcbc098f3ac57",
-      "track": "Chahun Main Ya Naa",
-      "artist": "Palak Muchhal, Arijit Singh",
-      "album": "Aashiqui 2",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T04:11:32.792Z"
+      "cached_at": "2026-12-01T04:14:23.068Z"
     }
   ]
 }
