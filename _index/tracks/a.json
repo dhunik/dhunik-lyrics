@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "track",
-  "updated_at": "2026-11-30T05:49:13.081Z",
+  "updated_at": "2026-12-02T09:07:18.028Z",
   "entries": [
     {
       "hash": "35747cdb611b87c3",
@@ -48,6 +48,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-11-30T05:49:04.793Z"
+    },
+    {
+      "hash": "9f5895d5194b306f",
+      "track": "Aaluma Doluma",
+      "artist": "Anirudh Ravichander, Badshah, G. Rokesh - Vedalam",
+      "album": "Vedalam",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-02T09:07:11.449Z"
     }
   ]
 }
