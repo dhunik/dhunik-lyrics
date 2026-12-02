@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "l",
   "type": "artist",
-  "updated_at": "2026-11-03T17:13:57.666Z",
+  "updated_at": "2026-12-02T08:46:16.664Z",
   "entries": [
     {
-      "hash": "effb6c1515c34164",
-      "track": "Keejo Kesari Ke Laal Remix",
-      "artist": "Lakhbir Singh Lakkha",
-      "album": "Keejo Kesari Ke Laal Remix",
+      "hash": "93b86f47a2d129ee",
+      "track": "Teri Ni Kararan",
+      "artist": "Lal Chand Yamla Jatt, Diljit Dosanjh, Shashwat Sachdev - Dhurandhar",
+      "album": "Dhurandhar (Original Motion Picture Soundtrack) (Dolby Atmos Version)",
       "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-03T17:13:05.988Z"
+      "has_plain": false,
+      "cached_at": "2026-12-02T08:43:54.806Z"
     }
   ]
 }
