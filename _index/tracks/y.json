@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "y",
   "type": "track",
-  "updated_at": "2026-12-02T16:50:37.106Z",
+  "updated_at": "2026-12-02T16:53:50.540Z",
   "entries": [
     {
       "hash": "c5464362ba433f10",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-02T16:50:19.963Z"
+    },
+    {
+      "hash": "3d8b98e143cb61b2",
+      "track": "Yeshanagula",
+      "artist": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam - The Paradise (Telugu)",
+      "album": "The Paradise (Telugu)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-02T16:53:48.884Z"
     }
   ]
 }
