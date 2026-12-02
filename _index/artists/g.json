@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "g",
   "type": "artist",
-  "updated_at": "2026-11-18T14:17:12.945Z",
+  "updated_at": "2026-12-02T16:56:15.009Z",
   "entries": [
     {
       "hash": "b5ae38bebe4809fe",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-11-18T14:16:34.721Z"
+    },
+    {
+      "hash": "d41390da79026b7e",
+      "track": "Irumudi Kattu",
+      "artist": "G.V. Prakash Kumar, Ananthu, Shiva Nirvana, Kalyan Chakravarthy - Irumudi",
+      "album": "Irumudi",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-02T16:56:11.791Z"
     }
   ]
 }
