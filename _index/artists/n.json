@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-11-30T08:38:39.785Z",
+  "updated_at": "2026-12-02T09:18:53.880Z",
   "entries": [
     {
-      "hash": "e7ed526d60751d6d",
-      "track": "Jaata Hai Tujh Tak",
-      "artist": "Pritam, Nikhil D'souza",
-      "album": "Murder 3",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-30T05:48:07.483Z"
-    },
-    {
-      "hash": "8890ddb41bdb46d3",
-      "track": "One Love (feat. Q-Tip)",
-      "artist": "Nas",
-      "album": "Illmatic",
+      "hash": "6a65c6716f7f23c4",
+      "track": "Wakhra Swag",
+      "artist": "Navv Inder, Badshah ft. Raj Ranjodh, Nick Dhammu - Wakhra Swag",
+      "album": "Wakhra Swag",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-30T08:38:30.781Z"
+      "cached_at": "2026-12-02T09:18:20.934Z"
     }
   ]
 }
