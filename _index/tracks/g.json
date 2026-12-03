@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "g",
   "type": "track",
-  "updated_at": "2026-12-01T08:21:03.170Z",
+  "updated_at": "2026-12-03T07:00:47.994Z",
   "entries": [
     {
-      "hash": "a944bed1ff3c93a6",
-      "track": "Gilehriyaan",
-      "artist": "Jonita Gandhi",
-      "album": "Dangal",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T08:17:12.419Z"
+      "hash": "d39b0f4efa5846c6",
+      "track": "Gehra Hua",
+      "artist": "Arijit Singh, Armaan Khan, Shashwat Sachdev, Irshad Kamil",
+      "album": "YouTube Music",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-03T06:59:45.448Z"
     }
   ]
 }
