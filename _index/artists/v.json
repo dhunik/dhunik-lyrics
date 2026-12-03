@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-12-01T06:46:23.458Z",
+  "updated_at": "2026-12-03T07:09:24.959Z",
   "entries": [
     {
-      "hash": "9817e980ee451766",
-      "track": "Tum Kyu Chale Ate Ho (Lofi)",
-      "artist": "Vicky Singh",
+      "hash": "982410c07f746ddc",
+      "track": "Tum Ho Toh (Movie: Saiyaara)",
+      "artist": "Vishal Mishra, Hansika Pareek, Raj Shekhar",
       "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-29T11:30:53.778Z"
-    },
-    {
-      "hash": "fefda12ca6a2aba1",
-      "track": "O Mere Sona Re Sona",
-      "artist": "Vishakha Mahore",
-      "album": "Retro Cool Vol.3",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T06:46:19.927Z"
+      "cached_at": "2026-12-03T07:06:08.473Z"
     }
   ]
 }
