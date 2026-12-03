@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-12-03T07:09:24.959Z",
+  "updated_at": "2026-12-03T13:31:54.029Z",
   "entries": [
     {
       "hash": "982410c07f746ddc",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-03T07:06:08.473Z"
+    },
+    {
+      "hash": "484cf831fc504a25",
+      "track": "Ram Dhun",
+      "artist": "Mithoon, Sonu Nigam, Sukhwinder Singh, Vijay Prakash, Mahalakshmi Iyer, Mohd. Danish",
+      "album": "Vanvaas",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-03T13:31:52.182Z"
     }
   ]
 }
