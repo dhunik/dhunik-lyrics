@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-12-01T04:08:59.383Z",
+  "updated_at": "2026-12-03T07:17:51.351Z",
   "entries": [
     {
-      "hash": "76225f1e4030d983",
-      "track": "Woh Lamhe Woh Baatein (Lofi Flip)",
-      "artist": "Atif Aslam, Mithoon, Roop Kumar Rathod, VIBIE",
-      "album": "Woh Lamhe Woh Baatein (Lofi Flip)",
+      "hash": "239bc6d82908542c",
+      "track": "Galliyan Returns",
+      "artist": "Ankit Tiwari, Manoj Muntashir",
+      "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-29T11:50:13.706Z"
-    },
-    {
-      "hash": "577b44e3ac5a1cbf",
-      "track": "Lut Gaye (From \"Lut Gaye\")",
-      "artist": "Jubin Nautiyal, Tanishk Bagchi, Manoj Muntashir",
-      "album": "World Music Day",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T04:08:56.517Z"
+      "cached_at": "2026-12-03T07:14:57.321Z"
     }
   ]
 }
