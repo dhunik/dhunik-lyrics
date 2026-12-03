@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-03T07:31:26.448Z",
+  "updated_at": "2026-12-03T13:46:27.881Z",
   "entries": [
     {
-      "hash": "60f77aa48e2a2933",
-      "track": "Thenmozhi - Official Video Song | Thiruchitrambalam | Dhanush | Anirudh | Sun Pictures",
-      "artist": "Anirudh Ravichander, Dhanush, Santhosh Narayanan",
-      "album": "YouTube Music",
+      "hash": "d8e575b4187ab2b2",
+      "track": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
+      "artist": "Arijit Singh, Sachet-Parampara",
+      "album": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T07:28:40.025Z"
+      "cached_at": "2026-12-03T13:43:25.544Z"
     }
   ]
 }
