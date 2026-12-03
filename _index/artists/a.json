@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-03T07:00:47.997Z",
+  "updated_at": "2026-12-03T07:31:26.448Z",
   "entries": [
     {
-      "hash": "d39b0f4efa5846c6",
-      "track": "Gehra Hua",
-      "artist": "Arijit Singh, Armaan Khan, Shashwat Sachdev, Irshad Kamil",
+      "hash": "60f77aa48e2a2933",
+      "track": "Thenmozhi - Official Video Song | Thiruchitrambalam | Dhanush | Anirudh | Sun Pictures",
+      "artist": "Anirudh Ravichander, Dhanush, Santhosh Narayanan",
       "album": "YouTube Music",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-03T06:59:45.448Z"
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-03T07:28:40.025Z"
     }
   ]
 }
