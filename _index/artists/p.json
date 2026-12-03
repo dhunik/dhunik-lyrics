@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-01T04:14:45.752Z",
+  "updated_at": "2026-12-03T07:22:07.383Z",
   "entries": [
     {
-      "hash": "b3003b9940711df0",
-      "track": "Teri Meri Kahaani",
-      "artist": "Arijit Singh, Palak Muchhal",
-      "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
+      "hash": "bc73fd19827ef468",
+      "track": "Raanjhan",
+      "artist": "Parampara Tandon",
+      "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T04:14:23.068Z"
+      "cached_at": "2026-12-03T07:17:52.415Z"
     }
   ]
 }
