@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-03T08:03:58.621Z",
+  "updated_at": "2026-12-03T13:46:27.886Z",
   "entries": [
     {
-      "hash": "bb9bffffe368bed6",
-      "track": "Dheeme Dheeme",
-      "artist": "Shreya Ghoshal",
-      "album": "YouTube Music",
+      "hash": "d8e575b4187ab2b2",
+      "track": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
+      "artist": "Arijit Singh, Sachet-Parampara",
+      "album": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T07:59:36.463Z"
+      "cached_at": "2026-12-03T13:43:25.544Z"
     }
   ]
 }
