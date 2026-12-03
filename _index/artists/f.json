@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "f",
   "type": "artist",
-  "updated_at": "2026-11-26T09:33:01.576Z",
+  "updated_at": "2026-12-03T07:48:27.358Z",
   "entries": [
     {
-      "hash": "db10ac4428defd66",
-      "track": "Taare",
-      "artist": "Farak, 10A",
-      "album": "Deewar Ke Uss Paar",
+      "hash": "c69fca1b5bf7b788",
+      "track": "Bol Kaffara Kya Hoga",
+      "artist": "Neha Kakkar, Farhan Sabri, DJ Chetas",
+      "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T09:28:16.333Z"
+      "cached_at": "2026-12-03T07:44:42.727Z"
     }
   ]
 }
