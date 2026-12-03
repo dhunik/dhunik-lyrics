@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-12-03T07:17:51.351Z",
+  "updated_at": "2026-12-03T07:51:03.930Z",
   "entries": [
     {
-      "hash": "239bc6d82908542c",
-      "track": "Galliyan Returns",
-      "artist": "Ankit Tiwari, Manoj Muntashir",
+      "hash": "d86c61d17c046026",
+      "track": "Hua Main",
+      "artist": "Manoj Muntashir",
       "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T07:14:57.321Z"
+      "cached_at": "2026-12-03T07:48:28.288Z"
     }
   ]
 }
