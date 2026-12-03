@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-02T09:07:18.160Z",
+  "updated_at": "2026-12-03T07:00:47.997Z",
   "entries": [
     {
-      "hash": "de35bee0cbdcd21c",
-      "track": "Tere Naam",
-      "artist": "Alka Yagnik - Tere Naam",
-      "album": "Tere Naam",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T08:52:18.294Z"
-    },
-    {
-      "hash": "9f5895d5194b306f",
-      "track": "Aaluma Doluma",
-      "artist": "Anirudh Ravichander, Badshah, G. Rokesh - Vedalam",
-      "album": "Vedalam",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T09:07:11.449Z"
+      "hash": "d39b0f4efa5846c6",
+      "track": "Gehra Hua",
+      "artist": "Arijit Singh, Armaan Khan, Shashwat Sachdev, Irshad Kamil",
+      "album": "YouTube Music",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-03T06:59:45.448Z"
     }
   ]
 }
