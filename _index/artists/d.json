@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-01T08:16:05.345Z",
+  "updated_at": "2026-12-03T07:31:26.451Z",
   "entries": [
     {
-      "hash": "932509e2837af8d3",
-      "track": "Mahiye Jinna Sohna",
-      "artist": "Darshan Raval",
-      "album": "Mahiye Jinna Sohna",
+      "hash": "60f77aa48e2a2933",
+      "track": "Thenmozhi - Official Video Song | Thiruchitrambalam | Dhanush | Anirudh | Sun Pictures",
+      "artist": "Anirudh Ravichander, Dhanush, Santhosh Narayanan",
+      "album": "YouTube Music",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T08:13:14.167Z"
+      "cached_at": "2026-12-03T07:28:40.025Z"
     }
   ]
 }
