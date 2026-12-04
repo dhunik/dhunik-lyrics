@@ -2,61 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "track",
-  "updated_at": "2026-12-01T09:35:36.209Z",
+  "updated_at": "2026-12-04T10:02:39.865Z",
   "entries": [
     {
-      "hash": "93c69ae31e1c0940",
-      "track": "Keh Do Na (Acoustic)",
-      "artist": "MusicByGaurav",
-      "album": "Keh Do Na (Acoustic)",
+      "hash": "7bc7472cc3b8e0ec",
+      "track": "Kun Faya Kun",
+      "artist": "A.R. Rahman, Javed Ali, Mohit Chauhan",
+      "album": "Rockstar",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-28T18:26:40.138Z"
-    },
-    {
-      "hash": "9860f06c08c2a182",
-      "track": "Kyu Hua (Male)",
-      "artist": "Arijit Singh, Arjuna Harjai",
-      "album": "Titoo MBA",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-29T10:37:20.050Z"
-    },
-    {
-      "hash": "15431df0338d579f",
-      "track": "Kyu Hua Reloaded",
-      "artist": "Arijit Singh, Sweta Bhatt, Ramji Gulati",
-      "album": "Kyu Hua Reloaded",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-29T11:19:41.553Z"
-    },
-    {
-      "hash": "3564ad4ab4464ff3",
-      "track": "Khairiyat (Bonus Track)",
-      "artist": "Pritam, Arijit Singh, Amitabh Bhattacharya",
-      "album": "Chhichhore",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-11-30T08:39:07.357Z"
-    },
-    {
-      "hash": "3e50ec21a8aebc0c",
-      "track": "Kaabil Hoon",
-      "artist": "Jubin Nautiyal, Palak Muchhal",
-      "album": "Kaabil",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T04:09:06.838Z"
-    },
-    {
-      "hash": "901dd7ef6f02e290",
-      "track": "Kyo Kisi Ko",
-      "artist": "Udit Narayan - Tere Naam",
-      "album": "Tere Naam",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T09:35:34.153Z"
+      "cached_at": "2026-12-04T09:57:08.049Z"
     }
   ]
 }
