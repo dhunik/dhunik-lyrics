@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-03T13:46:27.886Z",
+  "updated_at": "2026-12-04T05:08:25.543Z",
   "entries": [
     {
       "hash": "d8e575b4187ab2b2",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-03T13:43:25.544Z"
+    },
+    {
+      "hash": "244f06f2150a1949",
+      "track": "Roya Re",
+      "artist": "Sayeed Quadri",
+      "album": "Dhokha",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-04T05:08:15.482Z"
     }
   ]
 }
