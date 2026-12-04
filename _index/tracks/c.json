@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "c",
   "type": "track",
-  "updated_at": "2026-12-01T07:52:09.725Z",
+  "updated_at": "2026-12-04T10:27:03.162Z",
   "entries": [
     {
-      "hash": "51fd540e64cdd02d",
-      "track": "Chor Bazaari",
-      "artist": "Pritam, Neeraj Shridhar, Sunidhi Chauhan",
-      "album": "Love Aaj Kal (Original Motion Picture Soundtrack)",
+      "hash": "8ef856f1334b1ef1",
+      "track": "Channa Mereya (From \"Ae Dil Hai Mushkil\")",
+      "artist": "Arijit Singh",
+      "album": "Channa Mereya (From \"Ae Dil Hai Mushkil\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T07:47:36.143Z"
+      "cached_at": "2026-12-04T10:22:04.957Z"
     }
   ]
 }
