@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "h",
   "type": "artist",
-  "updated_at": "2026-11-26T15:05:10.335Z",
+  "updated_at": "2026-12-04T09:38:01.732Z",
   "entries": [
     {
-      "hash": "2a0b53520a91b755",
-      "track": "One Two Three Four (Get On The Dance Floor)",
-      "artist": "Vishal-Shekhar, Vishal Dadlani, Hamsika Iyer",
-      "album": "Chennai Express",
+      "hash": "4593aa1873c69fcc",
+      "track": "Maand",
+      "artist": "Bayaan, Hasan Raheem, Rovalio",
+      "album": "Safar",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T09:47:04.872Z"
-    },
-    {
-      "hash": "19ccf8ca2729b400",
-      "track": "Chammak Challo",
-      "artist": "Vishal-Shekhar, Akon, Hamsika Iyer",
-      "album": "Ra-One",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T09:47:29.679Z"
-    },
-    {
-      "hash": "d630e61e681f7307",
-      "track": "Pretty Please",
-      "artist": "Hearts2Hearts",
-      "album": "Pretty Please",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T10:03:16.340Z"
-    },
-    {
-      "hash": "9f6e05baf53a9d69",
-      "track": "Ez-Ez (From \"Dhurandhar\")",
-      "artist": "Hanumankind, Shashwat Sachdev, Raj Ranjodh, Diljit Dosanjh - Ez-Ez (From \"Dhurandhar\")",
-      "album": "Ez-Ez (From \"Dhurandhar\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T15:05:00.522Z"
+      "cached_at": "2026-12-04T09:37:01.106Z"
     }
   ]
 }
