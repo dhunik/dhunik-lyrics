@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-11-29T12:13:04.007Z",
+  "updated_at": "2026-12-04T10:16:38.014Z",
   "entries": [
     {
-      "hash": "9d6b464d2b2eb63c",
-      "track": "Mann Ki Lagan - LoFi Mix",
-      "artist": "Knockwell, Rahat Fateh Ali Khan",
-      "album": "Mann Ki Lagan - LoFi Mix",
+      "hash": "838defdbf2fb2404",
+      "track": "Tum Tak (From \"Raanjhanaa\")",
+      "artist": "Javed Ali, Pooja Vaidyanath, Keerthi Sagathia",
+      "album": "Tum Tak (From \"Raanjhanaa\")",
       "has_synced": false,
       "has_plain": true,
-      "cached_at": "2026-11-29T12:12:48.283Z"
+      "cached_at": "2026-12-04T10:11:39.801Z"
     }
   ]
 }
