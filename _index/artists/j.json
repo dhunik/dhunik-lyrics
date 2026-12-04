@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-01T08:21:03.172Z",
+  "updated_at": "2026-12-04T10:02:39.870Z",
   "entries": [
     {
-      "hash": "a944bed1ff3c93a6",
-      "track": "Gilehriyaan",
-      "artist": "Jonita Gandhi",
-      "album": "Dangal",
+      "hash": "7bc7472cc3b8e0ec",
+      "track": "Kun Faya Kun",
+      "artist": "A.R. Rahman, Javed Ali, Mohit Chauhan",
+      "album": "Rockstar",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-01T08:17:12.419Z"
+      "cached_at": "2026-12-04T09:57:08.049Z"
     }
   ]
 }
