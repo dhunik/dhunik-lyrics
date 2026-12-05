@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "t",
   "type": "track",
-  "updated_at": "2026-12-03T07:44:41.492Z",
+  "updated_at": "2026-12-05T15:39:05.119Z",
   "entries": [
     {
-      "hash": "d39c64e47d5da94c",
-      "track": "Tum Ho",
-      "artist": "Mohit Chauhan",
-      "album": "YouTube Music",
+      "hash": "74b39fe14414d8be",
+      "track": "Teri Jhuki Nazar",
+      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-03T07:39:09.386Z"
+      "has_plain": true,
+      "cached_at": "2026-12-05T15:37:39.714Z"
     }
   ]
 }
