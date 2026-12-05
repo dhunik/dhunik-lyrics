@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-04T05:08:25.543Z",
+  "updated_at": "2026-12-05T15:39:05.125Z",
   "entries": [
     {
-      "hash": "d8e575b4187ab2b2",
-      "track": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
-      "artist": "Arijit Singh, Sachet-Parampara",
-      "album": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-03T13:43:25.544Z"
-    },
-    {
-      "hash": "244f06f2150a1949",
-      "track": "Roya Re",
-      "artist": "Sayeed Quadri",
-      "album": "Dhokha",
+      "hash": "74b39fe14414d8be",
+      "track": "Teri Jhuki Nazar",
+      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-04T05:08:15.482Z"
+      "cached_at": "2026-12-05T15:37:39.714Z"
     }
   ]
 }
