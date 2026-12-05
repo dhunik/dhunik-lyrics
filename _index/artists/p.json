@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-03T07:22:07.383Z",
+  "updated_at": "2026-12-05T15:39:05.122Z",
   "entries": [
     {
-      "hash": "bc73fd19827ef468",
-      "track": "Raanjhan",
-      "artist": "Parampara Tandon",
-      "album": "YouTube Music",
+      "hash": "74b39fe14414d8be",
+      "track": "Teri Jhuki Nazar",
+      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-03T07:17:52.415Z"
+      "has_plain": true,
+      "cached_at": "2026-12-05T15:37:39.714Z"
     }
   ]
 }
