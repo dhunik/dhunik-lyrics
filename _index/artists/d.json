@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-03T07:31:26.451Z",
+  "updated_at": "2026-12-08T12:15:32.256Z",
   "entries": [
     {
-      "hash": "60f77aa48e2a2933",
-      "track": "Thenmozhi - Official Video Song | Thiruchitrambalam | Dhanush | Anirudh | Sun Pictures",
-      "artist": "Anirudh Ravichander, Dhanush, Santhosh Narayanan",
-      "album": "YouTube Music",
+      "hash": "9bb2c665b87acb8e",
+      "track": "打上花火",
+      "artist": "DAOKO, Kenshi Yonezu",
+      "album": "打上花火",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T07:28:40.025Z"
+      "cached_at": "2026-12-08T12:15:07.195Z"
     }
   ]
 }
