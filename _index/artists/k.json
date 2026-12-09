@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-04T10:16:38.014Z",
+  "updated_at": "2026-12-09T06:06:47.678Z",
   "entries": [
     {
-      "hash": "838defdbf2fb2404",
-      "track": "Tum Tak (From \"Raanjhanaa\")",
-      "artist": "Javed Ali, Pooja Vaidyanath, Keerthi Sagathia",
-      "album": "Tum Tak (From \"Raanjhanaa\")",
-      "has_synced": false,
+      "hash": "60f49a0f2ba385eb",
+      "track": "Maine Dil Se Kaha",
+      "artist": "Neelesh Misra, KK",
+      "album": "Rog",
+      "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-04T10:11:39.801Z"
+      "cached_at": "2026-12-09T06:01:28.398Z"
     }
   ]
 }
