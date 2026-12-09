@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "o",
   "type": "track",
-  "updated_at": "2026-12-01T06:46:23.437Z",
+  "updated_at": "2026-12-09T10:39:11.232Z",
   "entries": [
     {
-      "hash": "2a0b53520a91b755",
-      "track": "One Two Three Four (Get On The Dance Floor)",
-      "artist": "Vishal-Shekhar, Vishal Dadlani, Hamsika Iyer",
-      "album": "Chennai Express",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T09:47:04.872Z"
-    },
-    {
-      "hash": "cf408f8a8e05f9eb",
-      "track": "One Love",
-      "artist": "Shubh - One Love",
-      "album": "One Love",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T16:25:41.568Z"
-    },
-    {
-      "hash": "8890ddb41bdb46d3",
-      "track": "One Love (feat. Q-Tip)",
-      "artist": "Nas",
-      "album": "Illmatic",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-30T08:38:30.781Z"
-    },
-    {
-      "hash": "fefda12ca6a2aba1",
-      "track": "O Mere Sona Re Sona",
-      "artist": "Vishakha Mahore",
-      "album": "Retro Cool Vol.3",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T06:46:19.927Z"
+      "hash": "10ae4357f668e6d6",
+      "track": "O Saathi",
+      "artist": "Arijit Singh",
+      "album": "Shab",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-09T10:38:55.513Z"
     }
   ]
 }
