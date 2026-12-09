@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-12-02T09:18:53.880Z",
+  "updated_at": "2026-12-09T06:06:47.675Z",
   "entries": [
     {
-      "hash": "6a65c6716f7f23c4",
-      "track": "Wakhra Swag",
-      "artist": "Navv Inder, Badshah ft. Raj Ranjodh, Nick Dhammu - Wakhra Swag",
-      "album": "Wakhra Swag",
+      "hash": "60f49a0f2ba385eb",
+      "track": "Maine Dil Se Kaha",
+      "artist": "Neelesh Misra, KK",
+      "album": "Rog",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T09:18:20.934Z"
+      "has_plain": true,
+      "cached_at": "2026-12-09T06:01:28.398Z"
     }
   ]
 }
