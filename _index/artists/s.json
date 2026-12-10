@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-09T09:33:20.747Z",
+  "updated_at": "2026-12-10T15:46:34.583Z",
   "entries": [
     {
-      "hash": "ff4a4e487e0c8416",
-      "track": "FA FA FA (From \"O.M: Operation Mole\")",
-      "artist": "Sai Abhyankkar, Thamizh Aadhavan",
-      "album": "FA FA FA (From \"O.M: Operation Mole\")",
+      "hash": "8a551eeae44c1084",
+      "track": "Tumhare Liye (From \"Awarapan 2\")",
+      "artist": "Shreya Ghoshal, Wasif Ahmad, Sachin Urmtosh - Awarapan 2",
+      "album": "Awarapan 2",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-09T09:32:51.874Z"
+      "cached_at": "2026-12-10T15:41:11.603Z"
     }
   ]
 }
