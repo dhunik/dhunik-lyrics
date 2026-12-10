@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-10T15:51:39.707Z",
+  "updated_at": "2026-12-10T16:49:54.318Z",
   "entries": [
     {
-      "hash": "751c84692838aa53",
-      "track": "Toh Phir Aao - New Version (From \"Awarapan 2\")",
-      "artist": "Mithoon, Pritam, Sayeed Quadri, Subodhh Sharma - Awarapan 2",
-      "album": "Awarapan 2",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-10T15:46:36.655Z"
+      "hash": "a5a7a3bb5b7526ec",
+      "track": "Naal Nachna (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
+      "album": "Naal Nachna (From \"Dhurandhar\")",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-10T16:47:14.225Z"
     }
   ]
 }
