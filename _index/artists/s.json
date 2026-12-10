@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-10T16:49:54.318Z",
+  "updated_at": "2026-12-10T17:24:17.436Z",
   "entries": [
     {
-      "hash": "a5a7a3bb5b7526ec",
-      "track": "Naal Nachna (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
-      "album": "Naal Nachna (From \"Dhurandhar\")",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-10T16:47:14.225Z"
+      "hash": "2b0be87467954111",
+      "track": "Psycho Saiyaan (From \"Saaho\")",
+      "artist": "Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi",
+      "album": "Psycho Saiyaan (From \"Saaho\")",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-10T17:21:31.252Z"
     }
   ]
 }
