@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-03T13:46:27.881Z",
+  "updated_at": "2026-12-10T15:59:20.576Z",
   "entries": [
     {
-      "hash": "d8e575b4187ab2b2",
-      "track": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
-      "artist": "Arijit Singh, Sachet-Parampara",
-      "album": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
+      "hash": "aaa16d6949bbd1bc",
+      "track": "Piya Ghar Aaya - Homecoming (From \"Awarapan 2\")",
+      "artist": "Akhil Sachdeva, Abhishek Bhatia - Awarapan 2",
+      "album": "Awarapan: The Complete Soundtrack",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T13:43:25.544Z"
+      "cached_at": "2026-12-10T15:51:41.144Z"
     }
   ]
 }
