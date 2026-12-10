@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "track",
-  "updated_at": "2026-12-09T05:07:10.424Z",
+  "updated_at": "2026-12-10T17:24:17.434Z",
   "entries": [
     {
-      "hash": "6c339d3f5530e6a0",
-      "track": "Pani Da Rang",
-      "artist": "Ayushmann Khurrana",
-      "album": "YouTube Music",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-03T08:04:00.200Z"
-    },
-    {
-      "hash": "4e5610e9a77b8176",
-      "track": "Parwaaz",
-      "artist": "Farak, 10A",
-      "album": "Deewar Ke Uss Paar",
+      "hash": "2b0be87467954111",
+      "track": "Psycho Saiyaan (From \"Saaho\")",
+      "artist": "Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi",
+      "album": "Psycho Saiyaan (From \"Saaho\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-09T05:07:07.487Z"
+      "cached_at": "2026-12-10T17:21:31.252Z"
     }
   ]
 }
