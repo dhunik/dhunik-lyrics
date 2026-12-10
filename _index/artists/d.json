@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-08T12:15:32.256Z",
+  "updated_at": "2026-12-10T17:24:17.437Z",
   "entries": [
     {
-      "hash": "9bb2c665b87acb8e",
-      "track": "打上花火",
-      "artist": "DAOKO, Kenshi Yonezu",
-      "album": "打上花火",
+      "hash": "2b0be87467954111",
+      "track": "Psycho Saiyaan (From \"Saaho\")",
+      "artist": "Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi",
+      "album": "Psycho Saiyaan (From \"Saaho\")",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-08T12:15:07.195Z"
+      "cached_at": "2026-12-10T17:21:31.252Z"
     }
   ]
 }
