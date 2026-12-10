@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "track",
-  "updated_at": "2026-12-02T08:49:58.043Z",
+  "updated_at": "2026-12-10T16:49:54.315Z",
   "entries": [
     {
-      "hash": "6552ed25e95f7c2c",
-      "track": "Naah",
-      "artist": "Harrdy Sandhu, Jaani",
-      "album": "Naah",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T08:46:39.451Z"
-    },
-    {
-      "hash": "53f91e3f131f4081",
-      "track": "Nashe Si Chadh Gayi (From \"Befikre\")",
-      "artist": "Vishal and Sheykhar, Arijit Singh",
-      "album": "Befikre",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T08:49:50.462Z"
+      "hash": "a5a7a3bb5b7526ec",
+      "track": "Naal Nachna (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
+      "album": "Naal Nachna (From \"Dhurandhar\")",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-10T16:47:14.225Z"
     }
   ]
 }
