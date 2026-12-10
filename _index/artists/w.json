@@ -2,52 +2,16 @@
   "v": 1,
   "shard": "w",
   "type": "artist",
-  "updated_at": "2026-09-03T06:48:48.643Z",
+  "updated_at": "2026-12-10T15:46:34.587Z",
   "entries": [
     {
-      "hash": "824e84c742806c69",
-      "track": "Flares",
-      "artist": "The Script ft. Will.I.Am - No Sound Without Silence",
-      "album": "No Sound Without Silence",
+      "hash": "8a551eeae44c1084",
+      "track": "Tumhare Liye (From \"Awarapan 2\")",
+      "artist": "Shreya Ghoshal, Wasif Ahmad, Sachin Urmtosh - Awarapan 2",
+      "album": "Awarapan 2",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-06-12T04:03:24.717Z"
-    },
-    {
-      "hash": "4cf448f791957543",
-      "track": "Superheroes",
-      "artist": "The Script ft. Will.I.Am - No Sound Without Silence",
-      "album": "No Sound Without Silence",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-06-12T04:07:56.534Z"
-    },
-    {
-      "hash": "798e0608bec9a1a1",
-      "track": "Aala Re Aala Ganesha",
-      "artist": "Wajid Khan, Dr. Ganesh Chandanshive",
-      "album": "Ganesh Chaturthi Special",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-07-23T17:25:08.066Z"
-    },
-    {
-      "hash": "965570a1d2d22e43",
-      "track": "Miss You",
-      "artist": "Westlife - Westlife",
-      "album": "Westlife",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-08-13T13:44:07.902Z"
-    },
-    {
-      "hash": "513fb04d869ebf6a",
-      "track": "Tajdar-E-Haram",
-      "artist": "Wajid Khan",
-      "album": "Satyameva Jayate",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-09-03T06:48:39.724Z"
+      "cached_at": "2026-12-10T15:41:11.603Z"
     }
   ]
 }
