@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-05T15:39:05.122Z",
+  "updated_at": "2026-12-12T12:54:48.211Z",
   "entries": [
     {
-      "hash": "74b39fe14414d8be",
-      "track": "Teri Jhuki Nazar",
-      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-      "album": "Murder 3 (Original Motion Picture Soundtrack)",
-      "has_synced": true,
+      "hash": "82b4d22e788c43b0",
+      "track": "Manwa Na Maane",
+      "artist": "Panchayat Season 5 (Music from the Series)",
+      "album": "Panchayat Season 5 (Music from the Series)",
+      "has_synced": false,
       "has_plain": true,
-      "cached_at": "2026-12-05T15:37:39.714Z"
+      "cached_at": "2026-12-12T12:53:50.556Z"
     }
   ]
 }
