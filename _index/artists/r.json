@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-12-09T06:09:14.434Z",
+  "updated_at": "2026-12-13T07:03:30.433Z",
   "entries": [
     {
-      "hash": "24e68197156d1999",
-      "track": "Soni Soni (From \"Ishq Vishk Rebound\")",
-      "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli",
-      "album": "Soni Soni (From \"Ishq Vishk Rebound\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-01T07:12:12.867Z"
-    },
-    {
-      "hash": "c767f63149b5aad1",
-      "track": "Maula Mere Maula",
-      "artist": "Roop Kumar Rathod",
-      "album": "Kaho Naa Pyar Hai - Vol 4",
+      "hash": "18692a853467401a",
+      "track": "DIL KYUN YEH MERA",
+      "artist": "K.K., RAJESH ROSHAN, NASIR FARAAZ",
+      "album": "KITES",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-09T06:09:10.865Z"
+      "cached_at": "2026-12-13T07:02:55.778Z"
     }
   ]
 }
