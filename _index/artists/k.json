@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-09T06:06:47.678Z",
+  "updated_at": "2026-12-13T06:48:45.150Z",
   "entries": [
     {
       "hash": "60f49a0f2ba385eb",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-09T06:01:28.398Z"
+    },
+    {
+      "hash": "a7bd097ed9a867e5",
+      "track": "Beete Lamhein",
+      "artist": "K.K.",
+      "album": "The Train",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-13T06:48:39.207Z"
     }
   ]
 }
