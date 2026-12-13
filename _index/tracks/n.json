@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "track",
-  "updated_at": "2026-12-10T16:49:54.315Z",
+  "updated_at": "2026-12-13T06:09:06.555Z",
   "entries": [
     {
-      "hash": "a5a7a3bb5b7526ec",
-      "track": "Naal Nachna (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
-      "album": "Naal Nachna (From \"Dhurandhar\")",
-      "has_synced": false,
+      "hash": "5a8790852ba121f6",
+      "track": "Neki Ki Raah",
+      "artist": "Mithoon, Arijit Singh",
+      "album": "Traffic",
+      "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-10T16:47:14.225Z"
+      "cached_at": "2026-12-13T06:08:54.844Z"
     }
   ]
 }
