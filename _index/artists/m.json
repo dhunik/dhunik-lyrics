@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-12-14T13:53:31.982Z",
+  "updated_at": "2026-12-16T16:52:23.548Z",
   "entries": [
     {
-      "hash": "b5a125028fde15fe",
-      "track": "Thriller",
-      "artist": "Michael Jackson",
-      "album": "Michael: Songs From The Motion Picture",
+      "hash": "9213b59ad9c524ea",
+      "track": "Winterbreak",
+      "artist": "Muna",
+      "album": "About U",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-14T13:52:47.784Z"
+      "cached_at": "2026-12-16T16:51:39.794Z"
     }
   ]
 }
