@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-10T17:24:17.436Z",
+  "updated_at": "2026-12-17T15:46:47.326Z",
   "entries": [
     {
-      "hash": "2b0be87467954111",
-      "track": "Psycho Saiyaan (From \"Saaho\")",
-      "artist": "Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi",
-      "album": "Psycho Saiyaan (From \"Saaho\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-10T17:21:31.252Z"
+      "hash": "030fde8ac4c50d70",
+      "track": "Doorie",
+      "artist": "Atif Aslam, Sachin Gupta",
+      "album": "Doorie",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-17T15:46:00.083Z"
     }
   ]
 }
