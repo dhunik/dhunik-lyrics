@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "h",
   "type": "artist",
-  "updated_at": "2026-12-09T06:09:25.203Z",
+  "updated_at": "2026-12-17T16:57:47.925Z",
   "entries": [
     {
       "hash": "4593aa1873c69fcc",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-09T06:09:14.550Z"
+    },
+    {
+      "hash": "55644473d8fa2411",
+      "track": "Kokaina",
+      "artist": "Badshah, Simiran Kaur Dhadli, Hiten",
+      "album": "Unknown",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-17T16:57:46.532Z"
     }
   ]
 }
