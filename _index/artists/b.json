@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "b",
   "type": "artist",
-  "updated_at": "2026-12-17T17:25:45.560Z",
+  "updated_at": "2026-12-17T17:25:45.689Z",
   "entries": [
     {
       "hash": "4593aa1873c69fcc",
@@ -29,7 +29,7 @@
       "album": "Millennium",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-17T17:25:38.432Z"
+      "cached_at": "2026-12-17T17:25:36.830Z"
     }
   ]
 }
