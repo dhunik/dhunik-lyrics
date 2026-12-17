@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-17T15:46:47.326Z",
+  "updated_at": "2026-12-17T18:08:23.452Z",
   "entries": [
     {
       "hash": "030fde8ac4c50d70",
@@ -12,6 +12,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2026-12-17T15:46:00.083Z"
+    },
+    {
+      "hash": "331fb24b91ffb03d",
+      "track": "Phir Bhi Tumko Chaahunga",
+      "artist": "Mithoon, Arijit Singh, Shashaa Tirupati",
+      "album": "Half Girlfriend",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-17T18:08:16.369Z"
     }
   ]
 }
