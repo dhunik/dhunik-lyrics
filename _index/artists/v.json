@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-12-03T13:31:54.029Z",
+  "updated_at": "2026-12-18T05:05:59.550Z",
   "entries": [
     {
-      "hash": "982410c07f746ddc",
-      "track": "Tum Ho Toh (Movie: Saiyaara)",
-      "artist": "Vishal Mishra, Hansika Pareek, Raj Shekhar",
-      "album": "YouTube Music",
+      "hash": "d0b19726c7e5204a",
+      "track": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
+      "artist": "Ved Sharma",
+      "album": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-03T07:06:08.473Z"
-    },
-    {
-      "hash": "484cf831fc504a25",
-      "track": "Ram Dhun",
-      "artist": "Mithoon, Sonu Nigam, Sukhwinder Singh, Vijay Prakash, Mahalakshmi Iyer, Mohd. Danish",
-      "album": "Vanvaas",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-03T13:31:52.182Z"
+      "cached_at": "2026-12-18T05:05:42.181Z"
     }
   ]
 }
