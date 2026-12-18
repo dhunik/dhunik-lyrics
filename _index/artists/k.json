@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-13T06:48:45.150Z",
+  "updated_at": "2026-12-18T16:21:50.472Z",
   "entries": [
     {
       "hash": "60f49a0f2ba385eb",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-13T06:48:39.207Z"
+    },
+    {
+      "hash": "ebc7ccf8bfa400c8",
+      "track": "Kaise Bataaoon",
+      "artist": "Mithoon, KK, Sonal Chauhan",
+      "album": "3G - A Killer Connection",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-18T16:21:46.675Z"
     }
   ]
 }
