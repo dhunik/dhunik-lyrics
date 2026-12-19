@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-12T12:54:48.211Z",
+  "updated_at": "2026-12-19T11:54:46.855Z",
   "entries": [
     {
       "hash": "82b4d22e788c43b0",
@@ -12,6 +12,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2026-12-12T12:53:50.556Z"
+    },
+    {
+      "hash": "ea0f63b0dec43e79",
+      "track": "Shayad (Reprise)",
+      "artist": "Pritam, Arijit Singh, Madhubanti Bagchi",
+      "album": "Love Aaj Kal",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-19T11:54:40.577Z"
     }
   ]
 }
