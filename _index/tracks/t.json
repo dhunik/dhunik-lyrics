@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "t",
   "type": "track",
-  "updated_at": "2026-12-05T15:39:05.119Z",
+  "updated_at": "2026-12-19T08:15:27.730Z",
   "entries": [
     {
       "hash": "74b39fe14414d8be",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-05T15:37:39.714Z"
+    },
+    {
+      "hash": "baff45c296722aa4",
+      "track": "Tere Dard Se Dil",
+      "artist": "Kumar Sanu",
+      "album": "Deewana (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-19T08:15:24.923Z"
     }
   ]
 }
