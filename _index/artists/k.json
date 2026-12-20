@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-20T16:38:15.606Z",
+  "updated_at": "2026-12-20T16:38:25.843Z",
   "entries": [
     {
       "hash": "e3301d835aeb3491",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-20T16:37:58.757Z"
+    },
+    {
+      "hash": "b3a2ecaf00f508b2",
+      "track": "Tere Pyar Main",
+      "artist": "Kaavish",
+      "album": "Gunkali (Original Score)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-20T16:38:21.830Z"
     }
   ]
 }
