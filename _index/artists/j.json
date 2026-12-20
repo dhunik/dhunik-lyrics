@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-04T10:02:39.870Z",
+  "updated_at": "2026-12-20T11:20:57.548Z",
   "entries": [
     {
       "hash": "7bc7472cc3b8e0ec",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-04T09:57:08.049Z"
+    },
+    {
+      "hash": "d5b9d7140ebdf709",
+      "track": "On The Floor (Radio Edit)",
+      "artist": "Jennifer Lopez, Pitbull",
+      "album": "On The Floor",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-20T11:20:55.582Z"
     }
   ]
 }
