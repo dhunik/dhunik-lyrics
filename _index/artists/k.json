@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-20T14:22:38.051Z",
+  "updated_at": "2026-12-20T16:38:15.606Z",
   "entries": [
     {
-      "hash": "60f49a0f2ba385eb",
-      "track": "Maine Dil Se Kaha",
-      "artist": "Neelesh Misra, KK",
-      "album": "Rog",
+      "hash": "e3301d835aeb3491",
+      "track": "Baat Unkahi (feat. Samra Khan)",
+      "artist": "Kaavish",
+      "album": "Baat Unkahi",
       "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-09T06:01:28.398Z"
-    },
-    {
-      "hash": "a7bd097ed9a867e5",
-      "track": "Beete Lamhein",
-      "artist": "K.K.",
-      "album": "The Train",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-13T06:48:39.207Z"
-    },
-    {
-      "hash": "ebc7ccf8bfa400c8",
-      "track": "Kaise Bataaoon",
-      "artist": "Mithoon, KK, Sonal Chauhan",
-      "album": "3G - A Killer Connection",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-18T16:21:46.675Z"
-    },
-    {
-      "hash": "26e2c12540eba99a",
-      "track": "Humne Wahin Lagaya Dil (From \"Pati Patni Aur Woh Do\")",
-      "artist": "Badshah, Kunaal Vermaa, Devv Sadaana, Kishore Mondal",
-      "album": "Humne Wahin Lagaya Dil (From \"Pati Patni Aur Woh Do\")",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-20T14:22:36.208Z"
+      "has_plain": false,
+      "cached_at": "2026-12-20T16:37:58.757Z"
     }
   ]
 }
