@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-20T14:07:21.667Z",
+  "updated_at": "2026-12-20T16:15:02.429Z",
   "entries": [
     {
-      "hash": "030fde8ac4c50d70",
-      "track": "Doorie",
-      "artist": "Atif Aslam, Sachin Gupta",
-      "album": "Doorie",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-17T15:46:00.083Z"
-    },
-    {
-      "hash": "331fb24b91ffb03d",
-      "track": "Phir Bhi Tumko Chaahunga",
-      "artist": "Mithoon, Arijit Singh, Shashaa Tirupati",
-      "album": "Half Girlfriend",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-17T18:08:16.369Z"
-    },
-    {
-      "hash": "42d526abf290897b",
-      "track": "Teri Jhuki Nazar (Film Version)",
-      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-      "album": "Murder 3 (Original Motion Picture Soundtrack)",
+      "hash": "f60b8a70f026c8e6",
+      "track": "Chand Mera Dil - Shreya Ghoshal",
+      "artist": "Amitabh Bhattacharya, Sachin-Jigar, Shreya Ghoshal",
+      "album": "Chand Mera Dil",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-20T14:07:19.100Z"
+      "cached_at": "2026-12-20T16:12:22.723Z"
     }
   ]
 }
