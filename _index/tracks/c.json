@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "c",
   "type": "track",
-  "updated_at": "2026-12-20T14:48:47.803Z",
+  "updated_at": "2026-12-20T16:15:02.427Z",
   "entries": [
     {
-      "hash": "e214d1f7f6954235",
-      "track": "Chaleya (From \"Jawan\")",
-      "artist": "Anirudh Ravichander, Arijit Singh, Shilpa Rao - Chaleya (From \"Jawan\")",
-      "album": "Chaleya (From \"Jawan\")",
+      "hash": "f60b8a70f026c8e6",
+      "track": "Chand Mera Dil - Shreya Ghoshal",
+      "artist": "Amitabh Bhattacharya, Sachin-Jigar, Shreya Ghoshal",
+      "album": "Chand Mera Dil",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-12T05:41:42.945Z"
-    },
-    {
-      "hash": "2167c28c2fe4e267",
-      "track": "CHAAHATA DIL TUMKO",
-      "artist": "ADITYA NARAYAN, JASPREET KOHLI, SAMEER",
-      "album": "SHAAPIT THE CURSED",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-20T14:48:45.809Z"
+      "cached_at": "2026-12-20T16:12:22.723Z"
     }
   ]
 }
