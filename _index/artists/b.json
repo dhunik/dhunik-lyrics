@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "b",
   "type": "artist",
-  "updated_at": "2026-12-17T17:25:45.689Z",
+  "updated_at": "2026-12-20T14:23:44.543Z",
   "entries": [
     {
       "hash": "4593aa1873c69fcc",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-17T17:25:36.830Z"
+    },
+    {
+      "hash": "831a5fc3e7d81707",
+      "track": "Tu Har Lamha (From \"Khamoshiyan\")",
+      "artist": "Bobby-Imran, Arijit Singh, Sayeed Quadri",
+      "album": "Tu Har Lamha (From \"Khamoshiyan\")",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-20T14:23:42.194Z"
     }
   ]
 }
