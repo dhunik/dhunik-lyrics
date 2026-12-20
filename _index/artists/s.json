@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-17T18:08:23.452Z",
+  "updated_at": "2026-12-20T14:07:21.667Z",
   "entries": [
     {
       "hash": "030fde8ac4c50d70",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-17T18:08:16.369Z"
+    },
+    {
+      "hash": "42d526abf290897b",
+      "track": "Teri Jhuki Nazar (Film Version)",
+      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-20T14:07:19.100Z"
     }
   ]
 }
