@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-20T06:48:04.168Z",
+  "updated_at": "2026-12-20T06:48:39.938Z",
   "entries": [
     {
-      "hash": "2b0be87467954111",
-      "track": "Psycho Saiyaan (From \"Saaho\")",
-      "artist": "Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi",
-      "album": "Psycho Saiyaan (From \"Saaho\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-10T17:21:31.252Z"
-    },
-    {
-      "hash": "cf26cb88fab453bb",
-      "track": "BAD (Listenin' Continuous Mix) (feat. Vassy)",
-      "artist": "David Guetta",
-      "album": "Listen Again",
+      "hash": "8b446ee4e34db27c",
+      "track": "Ocarina (feat. Wolfpack)",
+      "artist": "Dimitri Vegas & Like Mike",
+      "album": "Find Tomorrow (Ocarina) [feat. Wolfpack & Katy B]",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-20T06:47:54.429Z"
+      "cached_at": "2026-12-20T06:48:04.174Z"
     }
   ]
 }
