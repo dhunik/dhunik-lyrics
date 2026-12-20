@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-19T11:54:46.841Z",
+  "updated_at": "2026-12-20T14:48:47.805Z",
   "entries": [
     {
       "hash": "aaa16d6949bbd1bc",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-19T11:54:40.577Z"
+    },
+    {
+      "hash": "2167c28c2fe4e267",
+      "track": "CHAAHATA DIL TUMKO",
+      "artist": "ADITYA NARAYAN, JASPREET KOHLI, SAMEER",
+      "album": "SHAAPIT THE CURSED",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-20T14:48:45.809Z"
     }
   ]
 }
