@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-10T17:24:17.437Z",
+  "updated_at": "2026-12-20T06:48:04.168Z",
   "entries": [
     {
       "hash": "2b0be87467954111",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-10T17:21:31.252Z"
+    },
+    {
+      "hash": "cf26cb88fab453bb",
+      "track": "BAD (Listenin' Continuous Mix) (feat. Vassy)",
+      "artist": "David Guetta",
+      "album": "Listen Again",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-20T06:47:54.429Z"
     }
   ]
 }
