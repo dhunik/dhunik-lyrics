@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-12-18T05:05:59.550Z",
+  "updated_at": "2026-12-20T21:41:07.398Z",
   "entries": [
     {
       "hash": "d0b19726c7e5204a",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-18T05:05:42.181Z"
+    },
+    {
+      "hash": "e1e44e68bf57fcca",
+      "track": "Dil Diyan Gallan",
+      "artist": "Vishal, Sheykhar, Atif Aslam",
+      "album": "Tiger Zinda Hai",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-20T21:41:05.011Z"
     }
   ]
 }
