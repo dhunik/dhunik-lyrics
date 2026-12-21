@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-20T21:41:07.422Z",
+  "updated_at": "2026-12-21T16:41:02.644Z",
   "entries": [
     {
       "hash": "aaa16d6949bbd1bc",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-20T21:41:05.011Z"
+    },
+    {
+      "hash": "6083c0e7b6efb72c",
+      "track": "Afghan Jalebi",
+      "artist": "Pritam, Akhtar Chanal Zahri",
+      "album": "Phantom",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-21T16:41:00.810Z"
     }
   ]
 }
