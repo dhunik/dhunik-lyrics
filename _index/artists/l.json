@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "l",
   "type": "artist",
-  "updated_at": "2026-12-21T16:49:12.201Z",
+  "updated_at": "2026-12-21T16:49:18.202Z",
   "entries": [
     {
       "hash": "93b86f47a2d129ee",
@@ -20,7 +20,7 @@
       "album": "Khandan",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-21T16:49:09.708Z"
+      "cached_at": "2026-12-21T16:49:14.321Z"
     }
   ]
 }
