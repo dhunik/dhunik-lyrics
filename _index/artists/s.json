@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-20T16:15:02.429Z",
+  "updated_at": "2026-12-21T16:44:44.841Z",
   "entries": [
     {
       "hash": "f60b8a70f026c8e6",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-20T16:12:22.723Z"
+    },
+    {
+      "hash": "dc9ea94b97ac0d41",
+      "track": "Ya Ali",
+      "artist": "Himesh Reshammiya, Sunidhi Chauhan",
+      "album": "Aap Kaa Surroor",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-21T16:44:43.249Z"
     }
   ]
 }
