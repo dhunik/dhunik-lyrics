@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "o",
   "type": "artist",
-  "updated_at": "2026-07-15T11:12:45.387Z",
+  "updated_at": "2026-12-22T04:40:29.679Z",
   "entries": [
     {
       "hash": "15377106d919e5ab",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-07-15T11:12:42.972Z"
+    },
+    {
+      "hash": "877920d397a202df",
+      "track": "mirrors demo",
+      "artist": "overtonight throwaways",
+      "album": "SWAT",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-22T04:40:28.322Z"
     }
   ]
 }
