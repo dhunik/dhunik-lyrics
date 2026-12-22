@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-12-20T16:54:49.344Z",
+  "updated_at": "2026-12-22T04:40:26.338Z",
   "entries": [
     {
       "hash": "9213b59ad9c524ea",
@@ -39,6 +39,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2026-12-20T16:54:48.019Z"
+    },
+    {
+      "hash": "57a16762aefe061a",
+      "track": "Im Sorry Mom",
+      "artist": "Marino",
+      "album": "Im Sorry Mom",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-22T04:40:24.976Z"
     }
   ]
 }
