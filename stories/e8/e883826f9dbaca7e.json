@@ -1,0 +1,100 @@
+{
+  "v": 1,
+  "key": "roi na|ninja",
+  "track": "Roi Na",
+  "artist": "Ninja",
+  "album": "Shiddat",
+  "language": "English",
+  "generated_at": "2026-12-24T08:49:57.499Z",
+  "model": "openai/gpt-oss-120b",
+  "summary": "The song expresses a lover's plea not to weep when memories surface, urging happiness despite separation. It moves from longing and sorrow to a resigned acceptance, underscored by spiritual references and a call for inner strength.",
+  "background": {
+    "composition": "A Punjabi‑Hindi fusion track with a melodic hook, featuring traditional dhol beats and modern synth layers.",
+    "cultural_context": "Released on Ninja's album Shiddat, the song blends contemporary pop with Punjabi folk motifs, reflecting the diaspora's emotional ties to love and faith.",
+    "fun_facts": [
+      "The phrase \"Roi Na\" (don't cry) is a common refrain in Punjabi love ballads, symbolising stoic endurance.",
+      "[Unverified] The music video was shot in the historic streets of Amritsar, highlighting Sikh cultural landmarks."
+    ]
+  },
+  "line_meanings": [
+    {
+      "original": "ਰੋਈ ਨਾ ਜੇ ਯਾਦ ਮੇਰੀ ਆਈ ਵੇ ਖੁਸ਼ ਰਹੀ ਅੱਖਾਂ ਨਾ ਭਰ ਆਈ ਵੇ",
+      "meaning": "Don't cry when my memory returns; stay happy and keep your eyes from filling with tears.",
+      "literary_device": "Repetition",
+      "mood": "Comforting"
+    },
+    {
+      "original": "ਹੋਯਾ ਕੀ ਜੇ ਤੂੰ ਮੈਥੋਂ ਦੂਰ ਹੋ ਗਿਆ",
+      "meaning": "What does it matter if you have become distant from me?",
+      "literary_device": "Rhetorical Question",
+      "mood": "Resigned"
+    },
+    {
+      "original": "ਸੁਪਨਾ ਦੋਵਾਂ ਦਾ ਚੂਰੋਂ ਚੂਰ ਹੋ ਗਿਆ",
+      "meaning": "Our shared dream has shattered into pieces.",
+      "literary_device": "Metaphor",
+      "mood": "Sorrowful"
+    },
+    {
+      "original": "ਤੇਰੀ ਗਲੀ ਚੋਂ ਘੱਰ ਛਡ ਕੇ ਦੂਜੇ ਮੁਹੱਲੇ ਵਿਚ ਘੱਰ ਪਾ ਲੇਯਾ",
+      "meaning": "You left your home on your street and settled in another neighborhood.",
+      "mood": "Nostalgic"
+    },
+    {
+      "original": "ਸਵੇਰੇ ਦੀ ਆਜ਼ਂ ਸੁਣਕੇ ਨਮਾਜ਼ ਦੀ ਜਗਾਹ ਤੇ ਤੇਰਾ ਨਾਮ ਮੈਂ ਲੇਯਾ",
+      "meaning": "Hearing the morning call, I whispered your name at the place of prayer.",
+      "literary_device": "Imagery",
+      "mood": "Devotional"
+    },
+    {
+      "original": "ਪਰ ਮੇਰੀ ਸੁਣੀ ਨਾ ਅੱਲਾਹ ਗੈਰ ਹੋ ਗਿਆ",
+      "meaning": "But my prayers went unheard; it felt like God turned away.",
+      "literary_device": "Personification",
+      "mood": "Despair"
+    },
+    {
+      "original": "ਉੱਤੋਂ ਦੁਨਿਯਾ ਦਾ ਸਾਡੇ ਨਾਲ ਵੈਰ ਹੋ ਗਿਆ",
+      "meaning": "From then on, the world turned hostile toward us.",
+      "mood": "Isolation"
+    },
+    {
+      "original": "ਵੈਸੇ ਤਾਂ ਖ੍ਯਾਲ ਵੇ ਤੂੰ ਆਪਣਾ ਮੇਰੇ ਬਿਨਾ ਰਖਣਾ ਸਿਖੇਯਾ ਨਈ",
+      "meaning": "Honestly, you never learned to keep your thoughts without me.",
+      "mood": "Bittersweet"
+    },
+    {
+      "original": "ਜਦੋਂ ਮੇਰੇ ਬਿਨਾ ਰਿਹਨਾ ਪੈਣਾ ਏ ਹਾਲੇ ਓ ਵਕ਼ਤ ਤੈਨੂੰ ਦੇਖਯਾ ਨਈ",
+      "meaning": "When you have to live without me, you still haven't truly seen the time.",
+      "mood": "Reflective"
+    },
+    {
+      "original": "ਸਹਾਰਾ ਕੋਯੀ ਦੇਵੇ ਤਾਂ ਏਹ੍ਸ਼ਾਨ ਨਾ ਲਈ",
+      "meaning": "If anyone offers you support, don't consider it a favor.",
+      "mood": "Cautious"
+    },
+    {
+      "original": "ਦੁਖ ਪੂਛੇ ਜੇ ਕੋਯੀ ਤੈਨੂੰ ਮੇਰਾ ਨਾਮ ਨਾ ਲਈ",
+      "meaning": "If sorrow asks, no one will mention my name to you.",
+      "mood": "Lonely"
+    },
+    {
+      "original": "ਵੇ ਨਿਰਮਾਣ ਜਯੂੰਦੇ ਜੀ ਨਾ ਮਰ ਜਾਇ ਵੇ",
+      "meaning": "O creator, may you live forever and never die.",
+      "literary_device": "Invocation",
+      "mood": "Hopeful"
+    }
+  ],
+  "themes": [
+    "Love",
+    "Separation",
+    "Faith",
+    "Resilience",
+    "Nostalgia"
+  ],
+  "mood_arc": [
+    "Longing",
+    "Sorrow",
+    "Reflection",
+    "Hope"
+  ]
+}
