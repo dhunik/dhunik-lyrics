@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "c",
   "type": "artist",
-  "updated_at": "2026-11-25T12:27:49.250Z",
+  "updated_at": "2026-12-24T19:16:12.658Z",
   "entries": [
     {
-      "hash": "143b527eee299f92",
-      "track": "Abrar’s Entry Jamal Kudu (From \"ANIMAL\")",
-      "artist": "Harshavardhan Rameshwar, Choir",
-      "album": "Abrar’s Entry Jamal Kudu (From \"ANIMAL\")",
+      "hash": "e6851e111446773c",
+      "track": "KABHI NA KABHI",
+      "artist": "ADITYA NARAYAN, CHIRRANTAN BHATT, SAMEER",
+      "album": "SHAAPIT THE CURSED",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-25T12:22:38.770Z"
+      "has_plain": true,
+      "cached_at": "2026-12-24T19:13:12.204Z"
     }
   ]
 }
