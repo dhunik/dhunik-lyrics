@@ -1,0 +1,107 @@
+{
+  "v": 1,
+  "key": "galliyan|ankit tiwari",
+  "track": "Galliyan",
+  "artist": "Ankit Tiwari",
+  "album": "Ek Villain",
+  "language": "English",
+  "generated_at": "2026-12-24T08:10:05.441Z",
+  "model": "openai/gpt-oss-120b",
+  "summary": "Galliyan is a haunting romantic ballad that expresses an obsessive longing for a beloved whose presence haunts every corner of the narrator's mind. The song moves from wistful yearning to a resigned acceptance of love's pain, painting the beloved's memory as both sanctuary and torment.",
+  "background": {
+    "composition": "A melodic Hindi ballad featuring piano, strings, and subtle electronic textures, structured around a simple verse‑chorus form with a soaring bridge.",
+    "cultural_context": "Featured in the 2014 Bollywood film Ek Villain, the song became a chart‑topper and is noted for its soulful vocals by Ankit Tiwari, reflecting contemporary Indian romantic cinema.",
+    "fun_facts": [
+      "Ankit Tiwari both composed and sang the track, marking his breakout as a playback singer.",
+      "The phrase \"तेरी गलियाँ\" (your lanes) became a popular meme on Indian social media after the song's release.",
+      "[Unverified] The song's music video was shot in the historic lanes of Old Delhi to match the lyrical imagery."
+    ]
+  },
+  "line_meanings": [
+    {
+      "original": "यहीं डूबें दिन मेरे, यहीं होते हैं सवेरे",
+      "meaning": "The narrator feels that both his days and mornings exist only in this place, emphasizing his emotional confinement.",
+      "literary_device": "Repetition",
+      "mood": "Melancholy"
+    },
+    {
+      "original": "यहीं मरना और जीना, यहीं मंदिर और मदीना",
+      "meaning": "He equates life and death, sacred and secular spaces with this location, showing its total dominance over his existence.",
+      "literary_device": "Metaphor",
+      "mood": "Intense"
+    },
+    {
+      "original": "तेरी गलियाँ, गलियाँ, तेरी गलियाँ",
+      "meaning": "The repeated mention of \"your lanes\" underscores how every street reminds him of the beloved.",
+      "literary_device": "Anaphora",
+      "mood": "Longing"
+    },
+    {
+      "original": "तू मेरी नींदों में सोता है",
+      "meaning": "He imagines the beloved sleeping within his dreams, blurring reality and imagination.",
+      "literary_device": "Personification",
+      "mood": "Dreamy"
+    },
+    {
+      "original": "तू मेरे अश्कों में रोता है",
+      "meaning": "The beloved is envisioned crying in the narrator's tears, indicating deep emotional connection.",
+      "literary_device": "Metaphor",
+      "mood": "Sorrowful"
+    },
+    {
+      "original": "सरगोशी सी है ख़यालों में",
+      "meaning": "His thoughts are restless and uneasy, like a lingering ache.",
+      "literary_device": "Simile",
+      "mood": "Restless"
+    },
+    {
+      "original": "तू ना हो फिर भी तू होता है",
+      "meaning": "Even in the beloved's physical absence, his presence is felt everywhere.",
+      "literary_device": "Paradox",
+      "mood": "Conflicted"
+    },
+    {
+      "original": "है सिला तू मेरे दर्द का",
+      "meaning": "The beloved is both the cause and the reward of his suffering.",
+      "literary_device": "Oxymoron",
+      "mood": "Bittersweet"
+    },
+    {
+      "original": "मेरे दिल की दुआएँ हैं",
+      "meaning": "His prayers are directed toward the beloved, showing devotion.",
+      "mood": "Devotional"
+    },
+    {
+      "original": "कैसा है रिश्ता तेरा‑मेरा? बे‑चेहरा, फिर भी कितना गहरा",
+      "meaning": "He questions their faceless yet profound relationship, highlighting emotional depth beyond physical identity.",
+      "literary_device": "Contrast",
+      "mood": "Reflective"
+    },
+    {
+      "original": "ये लम्हे, लम्हे ये रेशम से खो जाएँ, खो ना जाएँ हम से",
+      "meaning": "He wishes these moments to dissolve like silk, yet fears losing themselves in the process.",
+      "literary_device": "Imagery",
+      "mood": "Tender"
+    },
+    {
+      "original": "क़ाफ़िला वक्त का रोक ले अब दिल से जुदा ना हों",
+      "meaning": "He begs time to pause so that their hearts remain inseparable.",
+      "literary_device": "Metaphor",
+      "mood": "Hopeful"
+    }
+  ],
+  "themes": [
+    "Obsession",
+    "Longing",
+    "Painful Love",
+    "Memory",
+    "Timelessness"
+  ],
+  "mood_arc": [
+    "Melancholy",
+    "Yearning",
+    "Bittersweet",
+    "Reflective",
+    "Hopeful"
+  ]
+}
