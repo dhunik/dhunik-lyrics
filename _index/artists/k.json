@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-20T16:38:25.843Z",
+  "updated_at": "2026-12-25T13:33:02.519Z",
   "entries": [
     {
       "hash": "e3301d835aeb3491",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-20T16:38:21.830Z"
+    },
+    {
+      "hash": "3d7e913525fe49bc",
+      "track": "Bandhu 2.0 (From \"Cocktail 2\")",
+      "artist": "Irshad Kamil, Pritam, Kavita Seth, Neeraj Shridhar - Bandhu 2.0 (From \"Cocktail 2\")",
+      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-25T13:33:01.227Z"
     }
   ]
 }
