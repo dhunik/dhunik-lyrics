@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-25T13:25:46.482Z",
+  "updated_at": "2026-12-25T13:29:47.843Z",
   "entries": [
     {
-      "hash": "7bc7472cc3b8e0ec",
-      "track": "Kun Faya Kun",
-      "artist": "A.R. Rahman, Javed Ali, Mohit Chauhan",
-      "album": "Rockstar",
+      "hash": "8040de52b25c0c65",
+      "track": "Mahakaal",
+      "artist": "B Praak, Jaani",
+      "album": "Mahakaal",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-04T09:57:08.049Z"
-    },
-    {
-      "hash": "d5b9d7140ebdf709",
-      "track": "On The Floor (Radio Edit)",
-      "artist": "Jennifer Lopez, Pitbull",
-      "album": "On The Floor",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T11:20:55.582Z"
-    },
-    {
-      "hash": "2167c28c2fe4e267",
-      "track": "CHAAHATA DIL TUMKO",
-      "artist": "ADITYA NARAYAN, JASPREET KOHLI, SAMEER",
-      "album": "SHAAPIT THE CURSED",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-20T14:48:45.809Z"
-    },
-    {
-      "hash": "4f04717a17f66a7a",
-      "track": "Diwanay Dil | Coke Studio Nu.WAV",
-      "artist": "Talha Anjum, Talhah Yunus, Sabaat Batin, Jokhay",
-      "album": "Diwanay Dil | Coke Studio Nu.WAV",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-25T13:25:45.135Z"
+      "cached_at": "2026-12-25T13:29:34.720Z"
     }
   ]
 }
