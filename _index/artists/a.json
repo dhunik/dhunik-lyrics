@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-25T13:34:33.059Z",
+  "updated_at": "2026-12-25T13:37:27.281Z",
   "entries": [
     {
       "hash": "37773dd10bd5bca5",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-25T13:34:03.086Z"
+    },
+    {
+      "hash": "b8588e5d04563e41",
+      "track": "Tum Hardafa Ho",
+      "artist": "Ankit Tiwari",
+      "album": "Tum Hardafa Ho",
+      "has_synced": true,
+      "has_plain": false,
+      "cached_at": "2026-12-25T13:37:26.079Z"
     }
   ]
 }
