@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "t",
   "type": "artist",
-  "updated_at": "2026-12-25T07:38:36.239Z",
+  "updated_at": "2026-12-25T13:25:46.470Z",
   "entries": [
     {
       "hash": "5c20662348c04978",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-25T07:35:06.520Z"
+    },
+    {
+      "hash": "4f04717a17f66a7a",
+      "track": "Diwanay Dil | Coke Studio Nu.WAV",
+      "artist": "Talha Anjum, Talhah Yunus, Sabaat Batin, Jokhay",
+      "album": "Diwanay Dil | Coke Studio Nu.WAV",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-25T13:25:45.135Z"
     }
   ]
 }
