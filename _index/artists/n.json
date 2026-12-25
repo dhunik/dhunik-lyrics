@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-12-18T16:22:04.401Z",
+  "updated_at": "2026-12-25T13:34:33.061Z",
   "entries": [
     {
-      "hash": "60f49a0f2ba385eb",
-      "track": "Maine Dil Se Kaha",
-      "artist": "Neelesh Misra, KK",
-      "album": "Rog",
+      "hash": "37773dd10bd5bca5",
+      "track": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
+      "artist": "Raghav, Tanishk Bagchi, Asees Kaur, Nina Mathur - Teri Baaton Mein Aisa Uljha Jiya",
+      "album": "Teri Baaton Mein Aisa Uljha Jiya",
       "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-09T06:01:28.398Z"
-    },
-    {
-      "hash": "625782b4f7fe7316",
-      "track": "Second Hand Jawaani",
-      "artist": "Pritam, Miss Pooja, Neha Kakkar, Nakash Aziz",
-      "album": "Cocktail (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-18T16:22:02.872Z"
+      "has_plain": false,
+      "cached_at": "2026-12-25T13:34:03.086Z"
     }
   ]
 }
