@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-25T07:38:36.236Z",
+  "updated_at": "2026-12-25T07:43:10.980Z",
   "entries": [
     {
-      "hash": "5c20662348c04978",
-      "track": "Pal Pal (with Talwiinder)",
-      "artist": "Afusic, Talwiinder, AliSoomroMusic",
-      "album": "Pal Pal (with Talwiinder)",
+      "hash": "64360a8577a2b9ae",
+      "track": "Afsos",
+      "artist": "Anuv Jain, AP Dhillon",
+      "album": "Afsos",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-25T07:35:06.520Z"
+      "cached_at": "2026-12-25T07:41:58.986Z"
     }
   ]
 }
