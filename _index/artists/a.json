@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-25T13:27:30.506Z",
+  "updated_at": "2026-12-25T13:34:33.059Z",
   "entries": [
     {
-      "hash": "8dedf619be45e4d9",
-      "track": "Kaun Tujhe (Armaan Malik Version)",
-      "artist": "Armaan Malik",
-      "album": "Kaun Tujhe (Armaan Malik Version)",
+      "hash": "37773dd10bd5bca5",
+      "track": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
+      "artist": "Raghav, Tanishk Bagchi, Asees Kaur, Nina Mathur - Teri Baaton Mein Aisa Uljha Jiya",
+      "album": "Teri Baaton Mein Aisa Uljha Jiya",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-25T13:26:52.178Z"
+      "cached_at": "2026-12-25T13:34:03.086Z"
     }
   ]
 }
