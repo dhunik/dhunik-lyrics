@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "t",
   "type": "artist",
-  "updated_at": "2026-12-09T05:07:25.195Z",
+  "updated_at": "2026-12-25T07:38:36.239Z",
   "entries": [
     {
-      "hash": "49dc7de1139dc22a",
-      "track": "Heartbreak Kid",
-      "artist": "Talha Anjum, Umair",
-      "album": "My Terrible Mind",
+      "hash": "5c20662348c04978",
+      "track": "Pal Pal (with Talwiinder)",
+      "artist": "Afusic, Talwiinder, AliSoomroMusic",
+      "album": "Pal Pal (with Talwiinder)",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-09T05:07:11.615Z"
+      "cached_at": "2026-12-25T07:35:06.520Z"
     }
   ]
 }
