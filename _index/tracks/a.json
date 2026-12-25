@@ -2,70 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "track",
-  "updated_at": "2026-12-21T16:41:07.293Z",
+  "updated_at": "2026-12-25T07:43:10.979Z",
   "entries": [
     {
-      "hash": "35747cdb611b87c3",
-      "track": "Aayega Maza Ab Barsaat Ka (From \"Andaaz\")",
-      "artist": "Alka Yagnik, Babul Supriyo",
-      "album": "Aayega Maza Ab Barsaat Ka (From \"Andaaz\")",
+      "hash": "64360a8577a2b9ae",
+      "track": "Afsos",
+      "artist": "Anuv Jain, AP Dhillon",
+      "album": "Afsos",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-26T05:09:40.986Z"
-    },
-    {
-      "hash": "cd7fb1a3e0c317e6",
-      "track": "Aavan Jaavan",
-      "artist": "Pritam, Arijit Singh, Nikhita Gandhi, Amitabh Bhattacharya - WAR 2",
-      "album": "WAR 2",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T15:18:25.161Z"
-    },
-    {
-      "hash": "9db538a56ffe1eb1",
-      "track": "Aaluma Doluma (From \"Vedalam\")",
-      "artist": "Anirudh Ravichander, Badshah, G. Rokesh - Anirudh Certified Bangers",
-      "album": "Anirudh Certified Bangers",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-26T16:03:06.039Z"
-    },
-    {
-      "hash": "772930c3ce45311d",
-      "track": "Aadat",
-      "artist": "Yo Yo Honey Singh, Ap Dhillon",
-      "album": "51 Glorious Days",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-11-30T03:37:29.758Z"
-    },
-    {
-      "hash": "a253b8c8dbc4aef5",
-      "track": "Allah Maaf Kare",
-      "artist": "Pritam, Sonu Nigam, Shilpa Rao, Irshad Kamil",
-      "album": "Desi Boyz",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-11-30T05:49:04.793Z"
-    },
-    {
-      "hash": "9f5895d5194b306f",
-      "track": "Aaluma Doluma",
-      "artist": "Anirudh Ravichander, Badshah, G. Rokesh - Vedalam",
-      "album": "Vedalam",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T09:07:11.449Z"
-    },
-    {
-      "hash": "6083c0e7b6efb72c",
-      "track": "Afghan Jalebi",
-      "artist": "Pritam, Akhtar Chanal Zahri",
-      "album": "Phantom",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-21T16:41:04.091Z"
+      "cached_at": "2026-12-25T07:41:58.986Z"
     }
   ]
 }
