@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-25T13:37:27.281Z",
+  "updated_at": "2026-12-26T05:53:59.978Z",
   "entries": [
     {
       "hash": "37773dd10bd5bca5",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-25T13:37:26.079Z"
+    },
+    {
+      "hash": "aecba85f2960f69b",
+      "track": "Be Intehaan",
+      "artist": "Pritam Chakraborty, Atif Aslam, Sunidhi Chauhan",
+      "album": "Race 2 (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:53:57.524Z"
     }
   ]
 }
