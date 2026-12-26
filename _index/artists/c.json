@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "c",
   "type": "artist",
-  "updated_at": "2026-12-24T19:16:12.658Z",
+  "updated_at": "2026-12-26T05:54:30.603Z",
   "entries": [
     {
       "hash": "e6851e111446773c",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-24T19:13:12.204Z"
+    },
+    {
+      "hash": "93c400cee06735fc",
+      "track": "Yellow",
+      "artist": "Coldplay",
+      "album": "Parachutes",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:54:27.803Z"
     }
   ]
 }
