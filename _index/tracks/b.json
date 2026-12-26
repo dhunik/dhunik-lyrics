@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "b",
   "type": "track",
-  "updated_at": "2026-12-20T16:38:15.604Z",
+  "updated_at": "2026-12-26T05:53:52.945Z",
   "entries": [
     {
       "hash": "e3301d835aeb3491",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-20T16:37:58.757Z"
+    },
+    {
+      "hash": "f5a74d6db57138da",
+      "track": "Bedardi Se Pyaar Ka",
+      "artist": "Jubin Nautiyal, Meet Bros",
+      "album": "Bedardi Se Pyaar Ka",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:53:50.395Z"
     }
   ]
 }
