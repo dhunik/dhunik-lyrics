@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-25T13:33:02.515Z",
+  "updated_at": "2026-12-26T05:53:49.177Z",
   "entries": [
     {
       "hash": "863372881769681a",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-25T13:33:01.227Z"
+    },
+    {
+      "hash": "b73f8e5078f2c79b",
+      "track": "Meethi Meethi",
+      "artist": "Jubin Nautiyal, Payal Dev",
+      "album": "Meethi Meethi",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:53:44.126Z"
     }
   ]
 }
