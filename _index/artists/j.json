@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-25T13:29:47.843Z",
+  "updated_at": "2026-12-26T05:53:41.082Z",
   "entries": [
     {
       "hash": "8040de52b25c0c65",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-25T13:29:34.720Z"
+    },
+    {
+      "hash": "770d4ea742968825",
+      "track": "like JENNIE",
+      "artist": "JENNIE",
+      "album": "Ruby",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:53:39.826Z"
     }
   ]
 }
