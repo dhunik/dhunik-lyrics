@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "l",
   "type": "track",
-  "updated_at": "2026-12-26T05:53:41.094Z",
+  "updated_at": "2026-12-26T05:54:25.102Z",
   "entries": [
     {
       "hash": "c7ea73c8be3e40c3",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-26T05:53:39.826Z"
+    },
+    {
+      "hash": "395119ad9837725c",
+      "track": "Lush Life",
+      "artist": "Zara Larsson",
+      "album": "So Good",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:54:22.118Z"
     }
   ]
 }
