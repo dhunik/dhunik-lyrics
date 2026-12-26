@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-24T19:16:12.661Z",
+  "updated_at": "2026-12-26T05:54:21.153Z",
   "entries": [
     {
       "hash": "e6851e111446773c",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-24T19:13:12.204Z"
+    },
+    {
+      "hash": "948479dcf89bcb40",
+      "track": "Tera Naam Doon",
+      "artist": "Sachin-Jigar, Atif Aslam, Shalmali Kholgade, Priya Saraiya",
+      "album": "Entertainment (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-26T05:54:15.173Z"
     }
   ]
 }
