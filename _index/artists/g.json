@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "g",
   "type": "artist",
-  "updated_at": "2026-12-02T16:56:15.009Z",
+  "updated_at": "2026-12-27T06:37:25.400Z",
   "entries": [
     {
       "hash": "b5ae38bebe4809fe",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-02T16:56:11.791Z"
+    },
+    {
+      "hash": "ac394dee95f1e355",
+      "track": "Maharani",
+      "artist": "Karun, Lambo Drive, Arpit Bala, GHILDIYAL",
+      "album": "Qabool Hai (Deluxe)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-27T06:37:23.979Z"
     }
   ]
 }
