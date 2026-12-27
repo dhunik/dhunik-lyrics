@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-26T05:53:49.177Z",
+  "updated_at": "2026-12-27T06:37:54.633Z",
   "entries": [
     {
-      "hash": "863372881769681a",
-      "track": "Haseeno Ka Deewana",
-      "artist": "Raftaar, Payal Dev",
-      "album": "Kaabil",
+      "hash": "f5e2fc3c4cffe6d2",
+      "track": "Haath Varthi",
+      "artist": "MC Stan, KSHMR, Phenom",
+      "album": "Karam",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-21T16:48:03.448Z"
-    },
-    {
-      "hash": "3d7e913525fe49bc",
-      "track": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "artist": "Irshad Kamil, Pritam, Kavita Seth, Neeraj Shridhar - Bandhu 2.0 (From \"Cocktail 2\")",
-      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:33:01.227Z"
-    },
-    {
-      "hash": "b73f8e5078f2c79b",
-      "track": "Meethi Meethi",
-      "artist": "Jubin Nautiyal, Payal Dev",
-      "album": "Meethi Meethi",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-26T05:53:44.126Z"
+      "cached_at": "2026-12-27T06:37:25.043Z"
     }
   ]
 }
