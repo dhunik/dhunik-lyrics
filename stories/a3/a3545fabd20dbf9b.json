@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "key": "shararat from dhurandhar|jasmine sandlas",
+  "track": "Shararat (From \"Dhurandhar\")",
+  "artist": "Jasmine Sandlas, Madhubanti Bagchi, Shashwat Sachdev",
+  "album": "Shararat (From \"Dhurandhar\")",
+  "language": "English",
+  "generated_at": "2026-12-29T20:13:18.882Z",
+  "model": "openai/gpt-oss-120b",
+  "summary": "Shararat is a playful, flirtatious duet that celebrates the thrill of secret glances and mischievous love. The lyrics weave Hindi and Punjabi imagery to depict a budding romance that feels both tender and daring, moving from the excitement of a first encounter to a deeper, shared intimacy.",
+  "background": {
+    "composition": "A lively fusion of Punjabi folk beats and contemporary Bollywood pop, featuring catchy hooks and rhythmic claps.",
+    "cultural_context": "Featured in the Punjabi‑Hindi film Dhurandhar, the song captures youthful courtship traditions common in North Indian cinema.",
+    "fun_facts": [
+      "The track marks the first collaboration between singer Jasmine Sandlas and actor‑singer Madhubanti Bagchi.",
+      "Its music video uses vibrant street‑festival visuals to echo the song's mischievous tone.",
+      "[Unverified] The phrase \"ਕੱਚੀ ਕਲੀ\" (raw bud) is a Punjabi metaphor for fresh, innocent love."
+    ]
+  },
+  "line_meanings": [
+    {
+      "original": "तूने पर्दा उठाया, क्या बात हो गई",
+      "meaning": "You lifted the veil, and something unexpected happened between us.",
+      "literary_device": "Metaphor",
+      "mood": "Surprise"
+    },
+    {
+      "original": "हाय, ये मुलाक़ात वारदात हो गई",
+      "meaning": "Wow, this meeting turned into a remarkable event.",
+      "mood": "Excitement"
+    },
+    {
+      "original": "नैन मिलाए हमने एक-दूजे से यूँ",
+      "meaning": "Our eyes met each other like this.",
+      "literary_device": "Imagery",
+      "mood": "Longing"
+    },
+    {
+      "original": "ਰਾਤ ਹੋਈ, ਫਿਰ ਦਿਨ, ਫਿਰ ਸੇ ਰਾਤ ਹੋ ਗਈ",
+      "meaning": "Night turned into day, and then night came again, showing the passage of time together.",
+      "literary_device": "Repetition",
+      "mood": "Nostalgia"
+    },
+    {
+      "original": "ਕੱਚੀ ਕਲੀ, ਸਾਡਾ ਮਾਸੂਮ ਚਿਹਰਾ",
+      "meaning": "Like a fresh bud, our faces are innocent and pure.",
+      "literary_device": "Simile",
+      "mood": "Innocence"
+    },
+    {
+      "original": "ਨੀਅਤ ਨੂਰਾਨੀ, ਸਾਡਾ ਦਿਲ ਹੈ ਸੁਨਹਿਰਾ",
+      "meaning": "Our intentions are bright, and our hearts are golden.",
+      "literary_device": "Metaphor",
+      "mood": "Hope"
+    },
+    {
+      "original": "ਪਰਦੇ ਦੇ ਪਿੱਛੇ ਕੀ ਐ, ਕਿਸ ਨੂੰ ਪਤਾ",
+      "meaning": "What lies behind the curtain? No one knows.",
+      "literary_device": "Rhetorical Question",
+      "mood": "Mystery"
+    },
+    {
+      "original": "ਤੈਨੂੰ ਸ਼ਰਾਰਤ ਸਿਖਾਵਾਂ ਜਦੋਂ ਨੈਣਾਂ ਲੜਾਵਾਂ",
+      "meaning": "I’ll teach you mischief when our eyes playfully clash.",
+      "literary_device": "Personification",
+      "mood": "Playfulness"
+    },
+    {
+      "original": "ਨੈਣਾਂ 'ਚ ਮੇਰੇ ਇੱਕ ਨੀਲਾ ਸਮੰਦਰ",
+      "meaning": "In my eyes there is a blue ocean, symbolizing depth and allure.",
+      "literary_device": "Metaphor",
+      "mood": "Dreamy"
+    },
+    {
+      "original": "ਸਮੰਦਰ ਮੇਂ ਡੁਬਕੀ ਲਵਾਵਾਂ",
+      "meaning": "I’ll dive into that ocean with you.",
+      "mood": "Intimacy"
+    },
+    {
+      "original": "तुम भी हो तन्हा और हम अकेले",
+      "meaning": "You are also alone, and we are solitary together.",
+      "mood": "Loneliness"
+    },
+    {
+      "original": "जो साथ हुए, ला-जवाब हो गए",
+      "meaning": "When we came together, it became incomparable.",
+      "literary_device": "Hyperbole",
+      "mood": "Joy"
+    },
+    {
+      "original": "मेरे लबों पे सजी सुर्ख़ियाँ",
+      "meaning": "Bright headlines are painted on my lips, indicating bold expression.",
+      "literary_device": "Imagery",
+      "mood": "Confidence"
+    },
+    {
+      "original": "ਗੁਲਾਬੀ ਇਹ ਸ਼ਰਬਤ ਪਿਲਾਵਾਂ",
+      "meaning": "I’ll serve you a pink, sweet drink, a metaphor for affection.",
+      "literary_device": "Metaphor",
+      "mood": "Romance"
+    }
+  ],
+  "themes": [
+    "Flirtation",
+    "Innocence",
+    "Mystery",
+    "Playful Love",
+    "Youthful Desire"
+  ],
+  "mood_arc": [
+    "Surprise",
+    "Playfulness",
+    "Mystery",
+    "Intimacy",
+    "Joy"
+  ]
+}
