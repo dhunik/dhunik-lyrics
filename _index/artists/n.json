@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-12-25T13:34:33.061Z",
+  "updated_at": "2026-12-29T16:42:55.518Z",
   "entries": [
     {
-      "hash": "37773dd10bd5bca5",
-      "track": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
-      "artist": "Raghav, Tanishk Bagchi, Asees Kaur, Nina Mathur - Teri Baaton Mein Aisa Uljha Jiya",
-      "album": "Teri Baaton Mein Aisa Uljha Jiya",
+      "hash": "2986f545b8e5a9ff",
+      "track": "Dekhte Dekhte",
+      "artist": "Atif Aslam, Nusrat Fateh Ali Khan, Rochak Kohli",
+      "album": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:34:03.086Z"
+      "has_plain": true,
+      "cached_at": "2026-12-29T16:39:05.577Z"
     }
   ]
 }
