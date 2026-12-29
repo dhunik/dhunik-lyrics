@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "z",
   "type": "artist",
-  "updated_at": "2026-12-26T05:54:25.097Z",
+  "updated_at": "2026-12-29T17:37:53.082Z",
   "entries": [
     {
-      "hash": "1365a4a572b46b91",
-      "track": "Noor Chahal",
-      "artist": "Zee Music Company and Noor Chahal",
-      "album": "Chann Sitare Cover By Noor Chahal",
+      "hash": "52eb6851c616f759",
+      "track": "Asilu Kotenu Lukai",
+      "artist": "Zubeen Garg, Mahalaxmi",
+      "album": "Zubeen Forever - The Biggest Hits",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-17T14:49:34.617Z"
-    },
-    {
-      "hash": "395119ad9837725c",
-      "track": "Lush Life",
-      "artist": "Zara Larsson",
-      "album": "So Good",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-26T05:54:22.118Z"
+      "cached_at": "2026-12-29T17:37:30.814Z"
     }
   ]
 }
