@@ -2,52 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-29T03:59:09.188Z",
+  "updated_at": "2026-12-29T16:29:51.021Z",
   "entries": [
     {
-      "hash": "37773dd10bd5bca5",
-      "track": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
-      "artist": "Raghav, Tanishk Bagchi, Asees Kaur, Nina Mathur - Teri Baaton Mein Aisa Uljha Jiya",
-      "album": "Teri Baaton Mein Aisa Uljha Jiya",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:34:03.086Z"
-    },
-    {
-      "hash": "b8588e5d04563e41",
-      "track": "Tum Hardafa Ho",
-      "artist": "Ankit Tiwari",
-      "album": "Tum Hardafa Ho",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:37:26.079Z"
-    },
-    {
-      "hash": "aecba85f2960f69b",
-      "track": "Be Intehaan",
-      "artist": "Pritam Chakraborty, Atif Aslam, Sunidhi Chauhan",
-      "album": "Race 2 (Original Motion Picture Soundtrack)",
+      "hash": "74f14750c300802d",
+      "track": "Ek Mulaqat",
+      "artist": "Altamash Faridi",
+      "album": "Sonali Cable",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-26T05:53:57.524Z"
-    },
-    {
-      "hash": "948479dcf89bcb40",
-      "track": "Tera Naam Doon",
-      "artist": "Sachin-Jigar, Atif Aslam, Shalmali Kholgade, Priya Saraiya",
-      "album": "Entertainment (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-26T05:54:15.173Z"
-    },
-    {
-      "hash": "3fe7ce6d09e6ded8",
-      "track": "Per Sempre",
-      "artist": "Adriano Celentano",
-      "album": "Unicamente Celentano",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-29T03:59:01.781Z"
+      "cached_at": "2026-12-29T16:29:19.750Z"
     }
   ]
 }
