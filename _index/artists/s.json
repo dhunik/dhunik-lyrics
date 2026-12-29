@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-26T05:54:21.153Z",
+  "updated_at": "2026-12-29T17:29:48.342Z",
   "entries": [
     {
-      "hash": "e6851e111446773c",
-      "track": "KABHI NA KABHI",
-      "artist": "ADITYA NARAYAN, CHIRRANTAN BHATT, SAMEER",
-      "album": "SHAAPIT THE CURSED",
+      "hash": "4035f1ef593279a8",
+      "track": "Rehbara",
+      "artist": "Abhijeet Srivastava, Shayra Apoorva",
+      "album": "Rehbara - Single",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-24T19:13:12.204Z"
-    },
-    {
-      "hash": "948479dcf89bcb40",
-      "track": "Tera Naam Doon",
-      "artist": "Sachin-Jigar, Atif Aslam, Shalmali Kholgade, Priya Saraiya",
-      "album": "Entertainment (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-26T05:54:15.173Z"
+      "cached_at": "2026-12-29T17:28:44.559Z"
     }
   ]
 }
