@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "track",
-  "updated_at": "2026-12-20T21:41:07.277Z",
+  "updated_at": "2026-12-29T16:42:55.512Z",
   "entries": [
     {
-      "hash": "030fde8ac4c50d70",
-      "track": "Doorie",
-      "artist": "Atif Aslam, Sachin Gupta",
-      "album": "Doorie",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-17T15:46:00.083Z"
-    },
-    {
-      "hash": "e1e44e68bf57fcca",
-      "track": "Dil Diyan Gallan",
-      "artist": "Vishal, Sheykhar, Atif Aslam",
-      "album": "Tiger Zinda Hai",
+      "hash": "2986f545b8e5a9ff",
+      "track": "Dekhte Dekhte",
+      "artist": "Atif Aslam, Nusrat Fateh Ali Khan, Rochak Kohli",
+      "album": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-20T21:41:05.011Z"
+      "cached_at": "2026-12-29T16:39:05.577Z"
     }
   ]
 }
