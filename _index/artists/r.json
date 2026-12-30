@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2026-12-21T16:49:18.204Z",
+  "updated_at": "2026-12-30T20:10:40.852Z",
   "entries": [
     {
-      "hash": "18692a853467401a",
-      "track": "DIL KYUN YEH MERA",
-      "artist": "K.K., RAJESH ROSHAN, NASIR FARAAZ",
-      "album": "KITES",
+      "hash": "624f26ebefb4b879",
+      "track": "Trending Version",
+      "artist": "Rochak Kohli, Lauv, AKASA",
+      "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-13T07:02:55.778Z"
-    },
-    {
-      "hash": "e15574ae1e095921",
-      "track": "Tumhin Meri Mandir",
-      "artist": "Ravi, Lata Mangeshkar",
-      "album": "Khandan",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-21T16:49:14.321Z"
+      "cached_at": "2026-12-30T20:10:12.783Z"
     }
   ]
 }
