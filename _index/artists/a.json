@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-29T19:00:18.730Z",
+  "updated_at": "2026-12-30T20:04:42.631Z",
   "entries": [
     {
-      "hash": "4035f1ef593279a8",
-      "track": "Rehbara",
-      "artist": "Abhijeet Srivastava, Shayra Apoorva",
-      "album": "Rehbara - Single",
+      "hash": "5952cbef4aacaf61",
+      "track": "Main Phir Bhi Tumko Chaahunga",
+      "artist": "Mithoon, Arijit Singh, Shashaa Tirupati",
+      "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-29T17:28:44.559Z"
-    },
-    {
-      "hash": "4ada1a230dde8de4",
-      "track": "Raat Bhar",
-      "artist": "Aditya Rikhari",
-      "album": "De De Pyaar De 2 Deluxe Album",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-29T19:00:17.226Z"
+      "cached_at": "2026-12-30T20:04:23.446Z"
     }
   ]
 }
