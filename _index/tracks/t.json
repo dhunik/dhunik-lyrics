@@ -2,106 +2,16 @@
   "v": 1,
   "shard": "t",
   "type": "track",
-  "updated_at": "2026-12-30T20:05:28.529Z",
+  "updated_at": "2026-12-30T20:06:36.489Z",
   "entries": [
     {
-      "hash": "74b39fe14414d8be",
-      "track": "Teri Jhuki Nazar",
-      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-      "album": "Murder 3 (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-05T15:37:39.714Z"
-    },
-    {
-      "hash": "baff45c296722aa4",
-      "track": "Tere Dard Se Dil",
-      "artist": "Kumar Sanu",
-      "album": "Deewana (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-19T08:15:24.923Z"
-    },
-    {
-      "hash": "42d526abf290897b",
-      "track": "Teri Jhuki Nazar (Film Version)",
-      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-      "album": "Murder 3 (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T14:07:19.100Z"
-    },
-    {
-      "hash": "831a5fc3e7d81707",
-      "track": "Tu Har Lamha (From \"Khamoshiyan\")",
-      "artist": "Bobby-Imran, Arijit Singh, Sayeed Quadri",
-      "album": "Tu Har Lamha (From \"Khamoshiyan\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T14:23:42.194Z"
-    },
-    {
-      "hash": "b3a2ecaf00f508b2",
-      "track": "Tere Pyar Main",
-      "artist": "Kaavish",
-      "album": "Gunkali (Original Score)",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T16:38:21.830Z"
-    },
-    {
-      "hash": "f22c72b2fda6abd1",
-      "track": "Tu Mil Jaye To",
-      "artist": "Malay Sarkar",
-      "album": "Tu Mil Jaye To",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-20T16:54:48.019Z"
-    },
-    {
-      "hash": "e15574ae1e095921",
-      "track": "Tumhin Meri Mandir",
-      "artist": "Ravi, Lata Mangeshkar",
-      "album": "Khandan",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-21T16:49:09.708Z"
-    },
-    {
-      "hash": "24cad2e1b43d3921",
-      "track": "Toxic",
-      "artist": "BoyWithUke",
-      "album": "Toxic",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-22T04:40:18.157Z"
-    },
-    {
-      "hash": "b8588e5d04563e41",
-      "track": "Tum Hardafa Ho",
-      "artist": "Ankit Tiwari",
-      "album": "Tum Hardafa Ho",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:37:26.079Z"
-    },
-    {
-      "hash": "948479dcf89bcb40",
-      "track": "Tera Naam Doon",
-      "artist": "Sachin-Jigar, Atif Aslam, Shalmali Kholgade, Priya Saraiya",
-      "album": "Entertainment (Original Motion Picture Soundtrack)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-26T05:54:15.173Z"
-    },
-    {
-      "hash": "a3bf5ca389ae4ab3",
-      "track": "Tu Mera Koi Na Hoke Bhi Kuch Laage",
-      "artist": "Sachin-Jigar, Arijit Singh",
+      "hash": "95dd6963b05d64cc",
+      "track": "Trending Version",
+      "artist": "Yasser Desai, Arko",
       "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-30T20:05:22.352Z"
+      "cached_at": "2026-12-30T20:06:21.690Z"
     }
   ]
 }
