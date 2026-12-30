@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "i",
   "type": "artist",
-  "updated_at": "2026-12-28T07:38:56.579Z",
+  "updated_at": "2026-12-30T20:05:14.074Z",
   "entries": [
     {
-      "hash": "74367323d69e2916",
-      "track": "Aaja We Mahiya",
-      "artist": "Imran Khan",
-      "album": "Unforgettable",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-10T17:28:13.408Z"
-    },
-    {
-      "hash": "3d7e913525fe49bc",
-      "track": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "artist": "Irshad Kamil, Pritam, Kavita Seth, Neeraj Shridhar - Bandhu 2.0 (From \"Cocktail 2\")",
-      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:33:01.227Z"
-    },
-    {
-      "hash": "7032962899507522",
-      "track": "Shri Raghuvar Komal Kamal Nayan Ko Pehnao Jaimala",
-      "artist": "Indresh Upadhyay, Siddharth Amit Bhavsar, Ravindra Jain",
-      "album": "4:57",
+      "hash": "c1bb1292dd79a649",
+      "track": "Trending Version",
+      "artist": "Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi",
+      "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-28T07:38:48.372Z"
+      "cached_at": "2026-12-30T20:04:49.921Z"
     }
   ]
 }
