@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-30T20:04:42.631Z",
+  "updated_at": "2026-12-30T20:04:56.425Z",
   "entries": [
     {
       "hash": "5952cbef4aacaf61",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T20:04:23.446Z"
+    },
+    {
+      "hash": "c1bb1292dd79a649",
+      "track": "Trending Version",
+      "artist": "Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi",
+      "album": "Trending Bollywood 1 Min Mix",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:04:49.921Z"
     }
   ]
 }
