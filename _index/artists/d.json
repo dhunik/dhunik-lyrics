@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-20T06:48:39.938Z",
+  "updated_at": "2026-12-30T20:00:53.748Z",
   "entries": [
     {
-      "hash": "8b446ee4e34db27c",
-      "track": "Ocarina (feat. Wolfpack)",
-      "artist": "Dimitri Vegas & Like Mike",
-      "album": "Find Tomorrow (Ocarina) [feat. Wolfpack & Katy B]",
+      "hash": "8f86245bb1dbc49b",
+      "track": "Jawani Jan-E-Man House Trap",
+      "artist": "DJ Percy, Asha bhosle",
+      "album": "Jawani Jan-E-Man House Trap",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-20T06:48:04.174Z"
+      "cached_at": "2026-12-30T20:00:39.745Z"
     }
   ]
 }
