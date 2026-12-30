@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-30T20:06:36.494Z",
+  "updated_at": "2026-12-30T20:10:40.857Z",
   "entries": [
     {
-      "hash": "95dd6963b05d64cc",
+      "hash": "624f26ebefb4b879",
       "track": "Trending Version",
-      "artist": "Yasser Desai, Arko",
+      "artist": "Rochak Kohli, Lauv, AKASA",
       "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-30T20:06:21.690Z"
+      "cached_at": "2026-12-30T20:10:12.783Z"
     }
   ]
 }
