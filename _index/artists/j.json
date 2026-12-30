@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-26T05:53:41.082Z",
+  "updated_at": "2026-12-30T12:30:52.237Z",
   "entries": [
     {
       "hash": "8040de52b25c0c65",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-26T05:53:39.826Z"
+    },
+    {
+      "hash": "4538b424a9c7ccab",
+      "track": "Zeher",
+      "artist": "Praagya, Jvstsayin",
+      "album": null,
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T12:30:42.149Z"
     }
   ]
 }
