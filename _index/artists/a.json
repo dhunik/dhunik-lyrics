@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-30T20:10:40.857Z",
+  "updated_at": "2026-12-30T20:11:03.289Z",
   "entries": [
     {
       "hash": "624f26ebefb4b879",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T20:10:12.783Z"
+    },
+    {
+      "hash": "d9a9a01412739979",
+      "track": "Trending Version",
+      "artist": "Amit Trivedi",
+      "album": "Trending Bollywood 1 Min Mix",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:10:52.781Z"
     }
   ]
 }
