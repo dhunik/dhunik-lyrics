@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "l",
   "type": "track",
-  "updated_at": "2026-12-26T05:54:25.102Z",
+  "updated_at": "2026-12-30T20:15:19.448Z",
   "entries": [
     {
       "hash": "c7ea73c8be3e40c3",
@@ -48,6 +48,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-26T05:54:22.118Z"
+    },
+    {
+      "hash": "23578bd30c75d3e5",
+      "track": "Let's Nacho",
+      "artist": "Nucleya, Benny Dayal, Badshah - Kapoor & Sons (Since 1921)",
+      "album": "Nucleya, Benny Dayal",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:15:11.921Z"
     }
   ]
 }
