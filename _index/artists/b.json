@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "b",
   "type": "artist",
-  "updated_at": "2026-12-20T14:23:44.543Z",
+  "updated_at": "2026-12-30T20:15:23.863Z",
   "entries": [
     {
-      "hash": "4593aa1873c69fcc",
-      "track": "Maand",
-      "artist": "Bayaan, Hasan Raheem, Rovalio",
-      "album": "Safar",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-04T09:37:01.106Z"
-    },
-    {
-      "hash": "55644473d8fa2411",
-      "track": "Kokaina",
-      "artist": "Badshah, Simiran Kaur Dhadli, Hiten",
-      "album": "Unknown",
+      "hash": "23578bd30c75d3e5",
+      "track": "Let's Nacho",
+      "artist": "Nucleya, Benny Dayal, Badshah - Kapoor & Sons (Since 1921)",
+      "album": "Nucleya, Benny Dayal",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-17T16:57:46.532Z"
-    },
-    {
-      "hash": "5dbb4f74ec581454",
-      "track": "I Want It That Way",
-      "artist": "Backstreet Boys",
-      "album": "Millennium",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-17T17:25:36.830Z"
-    },
-    {
-      "hash": "831a5fc3e7d81707",
-      "track": "Tu Har Lamha (From \"Khamoshiyan\")",
-      "artist": "Bobby-Imran, Arijit Singh, Sayeed Quadri",
-      "album": "Tu Har Lamha (From \"Khamoshiyan\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T14:23:42.194Z"
+      "cached_at": "2026-12-30T20:15:11.921Z"
     }
   ]
 }
