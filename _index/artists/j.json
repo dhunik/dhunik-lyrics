@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "j",
   "type": "artist",
-  "updated_at": "2026-12-30T12:30:52.237Z",
+  "updated_at": "2026-12-30T20:08:00.087Z",
   "entries": [
     {
       "hash": "8040de52b25c0c65",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T12:30:42.149Z"
+    },
+    {
+      "hash": "64c0921bf7413f0d",
+      "track": "Trending Version",
+      "artist": "Jubin Nautiyal",
+      "album": "Trending Bollywood 1 Min Mix",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:07:53.591Z"
     }
   ]
 }
