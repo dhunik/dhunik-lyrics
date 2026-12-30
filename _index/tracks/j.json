@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "j",
   "type": "track",
-  "updated_at": "2026-12-10T16:37:33.236Z",
+  "updated_at": "2026-12-30T20:00:53.746Z",
   "entries": [
     {
-      "hash": "4536943f98388943",
-      "track": "Janiye (from the Netflix Film \"Chor Nikal Ke Bhaga\")",
-      "artist": "Vishal Mishra ft. Rashmeet Kaur - Chor Nikal Ke Bhaga (Soundtrack from the Netflix Film)",
-      "album": "Chor Nikal Ke Bhaga (Soundtrack from the Netflix Film)",
+      "hash": "8f86245bb1dbc49b",
+      "track": "Jawani Jan-E-Man House Trap",
+      "artist": "DJ Percy, Asha bhosle",
+      "album": "Jawani Jan-E-Man House Trap",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-10T16:36:52.064Z"
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:00:39.745Z"
     }
   ]
 }
