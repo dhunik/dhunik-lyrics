@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-30T20:05:28.643Z",
+  "updated_at": "2026-12-30T20:05:40.386Z",
   "entries": [
     {
       "hash": "5952cbef4aacaf61",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T20:05:22.352Z"
+    },
+    {
+      "hash": "63c890c5ab351d19",
+      "track": "Trending Version",
+      "artist": "Pritam, Arijit Singh",
+      "album": "Trending Bollywood 1 Min Mix",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-30T20:05:31.363Z"
     }
   ]
 }
