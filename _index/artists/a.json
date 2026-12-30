@@ -2,52 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2026-12-30T20:05:40.386Z",
+  "updated_at": "2026-12-30T20:06:36.494Z",
   "entries": [
     {
-      "hash": "5952cbef4aacaf61",
-      "track": "Main Phir Bhi Tumko Chaahunga",
-      "artist": "Mithoon, Arijit Singh, Shashaa Tirupati",
-      "album": "Trending Bollywood 1 Min Mix",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-30T20:04:23.446Z"
-    },
-    {
-      "hash": "c1bb1292dd79a649",
+      "hash": "95dd6963b05d64cc",
       "track": "Trending Version",
-      "artist": "Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi",
+      "artist": "Yasser Desai, Arko",
       "album": "Trending Bollywood 1 Min Mix",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-30T20:04:49.921Z"
-    },
-    {
-      "hash": "3a0023fde0ddcfd8",
-      "track": "Trending Version",
-      "artist": "Arijit Singh",
-      "album": "Trending Bollywood 1 Min Mix",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-30T20:05:19.536Z"
-    },
-    {
-      "hash": "a3bf5ca389ae4ab3",
-      "track": "Tu Mera Koi Na Hoke Bhi Kuch Laage",
-      "artist": "Sachin-Jigar, Arijit Singh",
-      "album": "Trending Bollywood 1 Min Mix",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-30T20:05:22.352Z"
-    },
-    {
-      "hash": "63c890c5ab351d19",
-      "track": "Trending Version",
-      "artist": "Pritam, Arijit Singh",
-      "album": "Trending Bollywood 1 Min Mix",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-30T20:05:31.363Z"
+      "cached_at": "2026-12-30T20:06:21.690Z"
     }
   ]
 }
