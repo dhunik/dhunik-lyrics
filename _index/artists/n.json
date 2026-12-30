@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-12-30T20:04:56.420Z",
+  "updated_at": "2026-12-30T20:15:23.861Z",
   "entries": [
     {
-      "hash": "2986f545b8e5a9ff",
-      "track": "Dekhte Dekhte",
-      "artist": "Atif Aslam, Nusrat Fateh Ali Khan, Rochak Kohli",
-      "album": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
+      "hash": "23578bd30c75d3e5",
+      "track": "Let's Nacho",
+      "artist": "Nucleya, Benny Dayal, Badshah - Kapoor & Sons (Since 1921)",
+      "album": "Nucleya, Benny Dayal",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-29T16:39:05.577Z"
-    },
-    {
-      "hash": "c1bb1292dd79a649",
-      "track": "Trending Version",
-      "artist": "Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi",
-      "album": "Trending Bollywood 1 Min Mix",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-30T20:04:49.921Z"
+      "cached_at": "2026-12-30T20:15:11.921Z"
     }
   ]
 }
