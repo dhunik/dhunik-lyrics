@@ -2,34 +2,16 @@
   "v": 1,
   "shard": "g",
   "type": "artist",
-  "updated_at": "2026-12-27T06:37:25.400Z",
+  "updated_at": "2026-12-31T11:45:53.512Z",
   "entries": [
     {
-      "hash": "b5ae38bebe4809fe",
-      "track": "Nazra Ke Teer",
-      "artist": "Vikram Sarkar, Guri Nimana",
-      "album": "Nazra Ke Teer",
+      "hash": "c2e940547638c03b",
+      "track": "Nazar Lagi",
+      "artist": "Goldie Sohel, Asees Kaur",
+      "album": "Nazar Lagi",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-11-18T14:16:34.721Z"
-    },
-    {
-      "hash": "d41390da79026b7e",
-      "track": "Irumudi Kattu",
-      "artist": "G.V. Prakash Kumar, Ananthu, Shiva Nirvana, Kalyan Chakravarthy - Irumudi",
-      "album": "Irumudi",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-02T16:56:11.791Z"
-    },
-    {
-      "hash": "ac394dee95f1e355",
-      "track": "Maharani",
-      "artist": "Karun, Lambo Drive, Arpit Bala, GHILDIYAL",
-      "album": "Qabool Hai (Deluxe)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-27T06:37:23.979Z"
+      "cached_at": "2026-12-31T11:44:12.981Z"
     }
   ]
 }
