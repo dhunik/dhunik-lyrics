@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "i",
   "type": "artist",
-  "updated_at": "2026-12-30T20:05:14.074Z",
+  "updated_at": "2026-12-31T06:13:32.163Z",
   "entries": [
     {
       "hash": "c1bb1292dd79a649",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T20:04:49.921Z"
+    },
+    {
+      "hash": "eabf16bd38b96ef4",
+      "track": "AYE KHUDA",
+      "artist": "RAHAT FATEH ALI KHAN, SUNNY BAWRA, INDER BAWRA",
+      "album": "RAHAT FATEH ALI KHAN, SUNNY BAWRA, INDER BAWRA",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-31T06:13:30.940Z"
     }
   ]
 }
