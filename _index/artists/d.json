@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "d",
   "type": "artist",
-  "updated_at": "2026-12-30T20:00:53.748Z",
+  "updated_at": "2026-12-31T10:53:13.681Z",
   "entries": [
     {
       "hash": "8f86245bb1dbc49b",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-30T20:00:39.745Z"
+    },
+    {
+      "hash": "1b1a2a8db1aaf602",
+      "track": "Ve Haaniyaan",
+      "artist": "Danny, Avvy Sra, Sagar",
+      "album": "Ve Haaniyaan",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-31T10:53:10.410Z"
     }
   ]
 }
