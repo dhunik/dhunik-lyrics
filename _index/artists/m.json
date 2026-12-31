@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "m",
   "type": "artist",
-  "updated_at": "2026-12-26T05:53:56.527Z",
+  "updated_at": "2026-12-31T06:13:45.183Z",
   "entries": [
     {
       "hash": "9213b59ad9c524ea",
@@ -66,6 +66,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-26T05:53:53.937Z"
+    },
+    {
+      "hash": "ea709222b4c069d6",
+      "track": "Khoya Khoya",
+      "artist": "Mohit Chauhan, Priya Panchal",
+      "album": "Mohit Chauhan, Priya Panchal",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2026-12-31T06:13:42.498Z"
     }
   ]
 }
