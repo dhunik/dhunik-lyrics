@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-31T06:09:45.230Z",
+  "updated_at": "2026-12-31T06:13:27.691Z",
   "entries": [
     {
-      "hash": "3a1881c56219cb72",
-      "track": "Trending Version",
-      "artist": "Sachin-Jigar, Rashmeet Kaur, Ash King",
-      "album": "Trending Bollywood 1 Min Mix",
+      "hash": "ddcba50baa2b0adb",
+      "track": "Mere Sang",
+      "artist": "Sunidhi Chauhan",
+      "album": "Sunidhi Chauhan",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-30T20:08:37.725Z"
-    },
-    {
-      "hash": "07f376e02d8c545b",
-      "track": "Tuti Bajuda Re Loom",
-      "artist": "Seema Mishra",
-      "album": "Ghoomar, Vol. 2",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-31T06:09:38.819Z"
+      "cached_at": "2026-12-31T06:13:08.376Z"
     }
   ]
 }
