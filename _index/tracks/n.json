@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "n",
   "type": "track",
-  "updated_at": "2026-12-31T11:44:12.065Z",
+  "updated_at": "2026-12-31T11:45:53.510Z",
   "entries": [
     {
-      "hash": "4b810e958fed5652",
-      "track": "Nafrat",
-      "artist": "Darshan Raval",
-      "album": "I Loved You",
+      "hash": "c2e940547638c03b",
+      "track": "Nazar Lagi",
+      "artist": "Goldie Sohel, Asees Kaur",
+      "album": "Nazar Lagi",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-31T11:40:38.125Z"
+      "cached_at": "2026-12-31T11:44:12.981Z"
     }
   ]
 }
