@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-27T06:37:54.633Z",
+  "updated_at": "2026-12-31T04:04:34.110Z",
   "entries": [
     {
-      "hash": "f5e2fc3c4cffe6d2",
-      "track": "Haath Varthi",
-      "artist": "MC Stan, KSHMR, Phenom",
-      "album": "Karam",
+      "hash": "3b79fb7e8873e9da",
+      "track": "Jimmy Jimmy Jimmy Aaja",
+      "artist": "Parvati Khan",
+      "album": "Disco Dancer",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-27T06:37:25.043Z"
+      "cached_at": "2026-12-31T04:04:09.009Z"
     }
   ]
 }
