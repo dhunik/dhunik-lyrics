@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-31T10:53:13.864Z",
+  "updated_at": "2026-12-31T11:40:37.163Z",
   "entries": [
     {
-      "hash": "7aab8aa290147363",
-      "track": "Aur Rang De",
-      "artist": "Seema Mishra",
-      "album": "Balam Chhoto So (Rajasthani Dance Songs)",
+      "hash": "25ece1d19556e044",
+      "track": "Meri Zindagi Hai Tu",
+      "artist": "Asim Azhar, Sabri Sisters",
+      "album": "Meri Zindagi Hai Tu",
       "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-31T06:19:27.832Z"
-    },
-    {
-      "hash": "1b1a2a8db1aaf602",
-      "track": "Ve Haaniyaan",
-      "artist": "Danny, Avvy Sra, Sagar",
-      "album": "Ve Haaniyaan",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-31T10:53:10.410Z"
+      "has_plain": false,
+      "cached_at": "2026-12-31T11:36:51.499Z"
     }
   ]
 }
