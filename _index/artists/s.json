@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-31T11:40:37.163Z",
+  "updated_at": "2026-12-31T14:52:09.030Z",
   "entries": [
     {
       "hash": "25ece1d19556e044",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-31T11:36:51.499Z"
+    },
+    {
+      "hash": "91d97dffacd7a118",
+      "track": "Vaada Raha",
+      "artist": "Toshi Sabri, Sharib Sabri",
+      "album": "Vaada Raha (Original Motion Picture Soundtrack)",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2026-12-31T14:52:07.330Z"
     }
   ]
 }
