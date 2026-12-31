@@ -2,25 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-31T06:13:32.144Z",
+  "updated_at": "2026-12-31T06:20:08.556Z",
   "entries": [
     {
-      "hash": "ddcba50baa2b0adb",
-      "track": "Mere Sang",
-      "artist": "Sunidhi Chauhan",
-      "album": "Sunidhi Chauhan",
+      "hash": "7aab8aa290147363",
+      "track": "Aur Rang De",
+      "artist": "Seema Mishra",
+      "album": "Balam Chhoto So (Rajasthani Dance Songs)",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-31T06:13:08.376Z"
-    },
-    {
-      "hash": "eabf16bd38b96ef4",
-      "track": "AYE KHUDA",
-      "artist": "RAHAT FATEH ALI KHAN, SUNNY BAWRA, INDER BAWRA",
-      "album": "RAHAT FATEH ALI KHAN, SUNNY BAWRA, INDER BAWRA",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-31T06:13:30.940Z"
+      "cached_at": "2026-12-31T06:19:27.832Z"
     }
   ]
 }
