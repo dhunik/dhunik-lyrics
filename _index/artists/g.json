@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "g",
   "type": "artist",
-  "updated_at": "2026-12-31T11:45:53.512Z",
+  "updated_at": "2027-01-01T12:18:22.519Z",
   "entries": [
     {
-      "hash": "c2e940547638c03b",
-      "track": "Nazar Lagi",
-      "artist": "Goldie Sohel, Asees Kaur",
-      "album": "Nazar Lagi",
+      "hash": "561bdcc6ae12a9b3",
+      "track": "Tuu",
+      "artist": "Harrdy Sandhu, Rony Ajnali, Gill Machhrai, MixSingh",
+      "album": "Tuu",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-31T11:44:12.981Z"
+      "cached_at": "2027-01-01T12:18:09.308Z"
     }
   ]
 }
