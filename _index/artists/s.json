@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-01T10:19:56.539Z",
+  "updated_at": "2027-01-01T10:20:39.742Z",
   "entries": [
     {
       "hash": "25ece1d19556e044",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-01T10:19:55.156Z"
+    },
+    {
+      "hash": "47086cf66dc6a846",
+      "track": "Unstoppable",
+      "artist": "Sia",
+      "album": "Unstoppable",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T10:20:36.383Z"
     }
   ]
 }
