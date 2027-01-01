@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "c",
   "type": "artist",
-  "updated_at": "2026-12-26T05:54:30.603Z",
+  "updated_at": "2027-01-01T19:30:29.643Z",
   "entries": [
     {
       "hash": "e6851e111446773c",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-26T05:54:27.803Z"
+    },
+    {
+      "hash": "47f39e162d6bdf86",
+      "track": "MAST MAGAN",
+      "artist": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
+      "album": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T19:30:28.198Z"
     }
   ]
 }
