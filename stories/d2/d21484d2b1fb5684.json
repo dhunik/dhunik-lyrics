@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "key": "ae ajnabee coke studio bharat|aditya rikhari",
+  "track": "Ae Ajnabee | Coke Studio Bharat",
+  "artist": "Aditya Rikhari, Ravator, Kutle Khan",
+  "album": "Ae Ajnabee | Coke Studio Bharat",
+  "language": "English",
+  "generated_at": "2027-01-01T12:57:57.684Z",
+  "model": "openai/gpt-oss-120b",
+  "summary": "Ae Ajnabee is a soulful ode to an unexpected, almost fated love that feels both mysterious and inevitable. The narrator wrestles with the paradox of strangers becoming lovers, moving from tentative curiosity to a deep, lingering devotion.",
+  "background": {
+    "composition": "A fusion of contemporary folk and Hindustani classical elements, featuring traditional instruments and a melodic hook that repeats like a mantra.",
+    "cultural_context": "The song was created for Coke Studio Bharat, a platform that showcases India's regional musical traditions blended with modern production, highlighting the timeless theme of love across linguistic borders.",
+    "fun_facts": [
+      "The track features Kutle Khan, a renowned folk singer from Himachal Pradesh, bringing authentic Himalayan vocal textures.",
+      "The repetitive \"Ni Sa, Ni Re\" segment is based on a simple sargam (musical scale) exercise used in Indian classical training.",
+      "[Unverified] The phrase \"Barahkhadi\" references a 12‑note melodic framework common in Rajasthani folk music."
+    ]
+  },
+  "line_meanings": [
+    {
+      "original": "Ae Ajnabi Dil Ki Lagi Ka Silsila Chalte Rehne Do",
+      "meaning": "Hey stranger, let the unfolding of this sudden love continue without interference.",
+      "literary_device": "Metaphor",
+      "mood": "Longing"
+    },
+    {
+      "original": "Tera Mera Milna Aise Ittefaqan To Na Hua",
+      "meaning": "Our meeting feels too perfect to be mere coincidence.",
+      "literary_device": "Hyperbole",
+      "mood": "Wonder"
+    },
+    {
+      "original": "Kuch To Hoga Ishq Mein Tere Main Yoon Paagal To Na Hua",
+      "meaning": "There must be something special in your love; I’m not crazy, just deeply affected.",
+      "mood": "Confession"
+    },
+    {
+      "original": "Koi Wajah Hogi Ke Tu Ho Rubaru To Chain Hai",
+      "meaning": "There must be a reason you bring me peace whenever we face each other.",
+      "mood": "Peaceful"
+    },
+    {
+      "original": "Ke Meri Har Subah Mein Tu Shaamein Meri Dhalte Rehne De",
+      "meaning": "You become my sunrise, and my evenings keep fading into you.",
+      "literary_device": "Imagery",
+      "mood": "Romantic"
+    },
+    {
+      "original": "Ujri Guzri Teri Ghoonghat Mein Chamke Bijri",
+      "meaning": "Your veil glitters like a flash of lightning, illuminating the night.",
+      "literary_device": "Simile",
+      "mood": "Awe"
+    },
+    {
+      "original": "Ek Umar Ye Beet Gayi Dastak Hue Darwaze Par",
+      "meaning": "A whole lifetime passed before a knock finally arrived at my heart’s door.",
+      "literary_device": "Metaphor",
+      "mood": "Hope"
+    },
+    {
+      "original": "Soye The Apne Janaaze Par Tumse Mile Phir Ikk Dafa",
+      "meaning": "I was dormant, like a funeral pyre, until I met you once more.",
+      "literary_device": "Metaphor",
+      "mood": "Revival"
+    },
+    {
+      "original": "Jeene Ki Khwahish Si Hui Ke Tu Mere Seene Mein Ye Saansein Meri Chalte Rehne De",
+      "meaning": "Your presence sparked a desire to live, letting my breath flow freely within my chest.",
+      "mood": "Renewal"
+    },
+    {
+      "original": "Kori Kori Saans Ye Mhari Ye Naam Jape Se Tharo, Gori",
+      "meaning": "Our breaths mingle gently, chanting your name like a prayer, dear one.",
+      "literary_device": "Alliteration",
+      "mood": "Intimacy"
+    },
+    {
+      "original": "Geet Birah Ka Kaan Sunave Raag Bhi Tu Hi, Tu Barahkhadi",
+      "meaning": "Your voice sings the song of separation, yet you are also the melody itself, a twelve‑note scale.",
+      "literary_device": "Metaphor",
+      "mood": "Melancholy"
+    },
+    {
+      "original": "Peed Baan Jalti Jaan Rang Lagyo Chhute Praan",
+      "meaning": "My heart burns like a fire, coloring my very soul with your touch.",
+      "literary_device": "Imagery",
+      "mood": "Passion"
+    }
+  ],
+  "themes": [
+    "Unexpected Love",
+    "Fate and Destiny",
+    "Transformation",
+    "Longing",
+    "Cultural Fusion"
+  ],
+  "mood_arc": [
+    "Curiosity",
+    "Wonder",
+    "Peaceful Devotion",
+    "Hopeful Renewal",
+    "Passionate Fulfillment"
+  ]
+}
