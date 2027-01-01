@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "l",
   "type": "track",
-  "updated_at": "2026-12-31T08:01:11.747Z",
+  "updated_at": "2027-01-01T10:20:18.085Z",
   "entries": [
     {
       "hash": "c7ea73c8be3e40c3",
@@ -66,6 +66,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-31T08:01:05.541Z"
+    },
+    {
+      "hash": "927b17aba6883f4b",
+      "track": "Lose My Mind (feat. Doja Cat)",
+      "artist": "Don Toliver",
+      "album": "Lose My Mind [From F1® The Movie]",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T10:20:11.486Z"
     }
   ]
 }
