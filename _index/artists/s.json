@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-01T10:20:39.742Z",
+  "updated_at": "2027-01-01T19:30:50.188Z",
   "entries": [
     {
-      "hash": "25ece1d19556e044",
-      "track": "Meri Zindagi Hai Tu",
-      "artist": "Asim Azhar, Sabri Sisters",
-      "album": "Meri Zindagi Hai Tu",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-31T11:36:51.499Z"
-    },
-    {
-      "hash": "91d97dffacd7a118",
-      "track": "Vaada Raha",
-      "artist": "Toshi Sabri, Sharib Sabri",
-      "album": "Vaada Raha (Original Motion Picture Soundtrack)",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2026-12-31T14:52:07.330Z"
-    },
-    {
-      "hash": "4a4cc24b03bfa120",
-      "track": "Deewani Main Deewani",
-      "artist": "Abhijit, Sadhna Sargam",
-      "album": "Deewani Main Deewani (From \"Mere Jeevan Saathi\")",
+      "hash": "47f39e162d6bdf86",
+      "track": "MAST MAGAN",
+      "artist": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
+      "album": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2027-01-01T10:19:55.156Z"
-    },
-    {
-      "hash": "47086cf66dc6a846",
-      "track": "Unstoppable",
-      "artist": "Sia",
-      "album": "Unstoppable",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2027-01-01T10:20:36.383Z"
+      "cached_at": "2027-01-01T19:30:28.198Z"
     }
   ]
 }
