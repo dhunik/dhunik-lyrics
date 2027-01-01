@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "u",
   "type": "artist",
-  "updated_at": "2026-12-01T09:35:36.251Z",
+  "updated_at": "2027-01-01T10:20:09.021Z",
   "entries": [
     {
       "hash": "6b0dc3aaa8a1520e",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-01T09:35:34.153Z"
+    },
+    {
+      "hash": "3284dc90cd83874e",
+      "track": "Abhi to Mohabbat Ka",
+      "artist": "Udit Narayan, Alka Yagnik",
+      "album": "Hum Ho Gaye Aap Ke",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T10:20:07.465Z"
     }
   ]
 }
