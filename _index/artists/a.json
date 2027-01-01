@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2027-01-01T12:29:40.662Z",
+  "updated_at": "2027-01-01T19:29:57.948Z",
   "entries": [
     {
-      "hash": "d21484d2b1fb5684",
-      "track": "Ae Ajnabee | Coke Studio Bharat",
-      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
-      "album": "Ae Ajnabee | Coke Studio Bharat",
+      "hash": "9bba1d4fe129d638",
+      "track": "Tu Chahiye",
+      "artist": "Pritam, Atif Aslam, Amitabh Bhattacharya",
+      "album": "Pritam, Atif Aslam, Amitabh Bhattacharya",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2027-01-01T12:29:21.138Z"
+      "has_plain": true,
+      "cached_at": "2027-01-01T19:29:46.235Z"
     }
   ]
 }
