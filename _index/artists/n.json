@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "n",
   "type": "artist",
-  "updated_at": "2026-12-31T11:28:07.042Z",
+  "updated_at": "2027-01-01T19:31:48.323Z",
   "entries": [
     {
       "hash": "23578bd30c75d3e5",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2026-12-31T11:27:58.604Z"
+    },
+    {
+      "hash": "a6f048608ae66ec0",
+      "track": "Tum Se Tum Tak",
+      "artist": "Niyam",
+      "album": "Niyam",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T19:31:46.234Z"
     }
   ]
 }
