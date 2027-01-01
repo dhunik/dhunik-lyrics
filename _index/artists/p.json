@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2027-01-01T19:29:57.945Z",
+  "updated_at": "2027-01-01T19:31:06.755Z",
   "entries": [
     {
       "hash": "9bba1d4fe129d638",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-01T19:29:46.235Z"
+    },
+    {
+      "hash": "b10cebb06b697b5c",
+      "track": "Tera Hone Laga Hoon",
+      "artist": "Pritam Chakraborty, Atif Aslam, Alisha Chinai",
+      "album": "Pritam Chakraborty, Atif Aslam, Alisha Chinai",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T19:31:05.074Z"
     }
   ]
 }
