@@ -2,43 +2,16 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2026-12-27T06:37:25.341Z",
+  "updated_at": "2027-01-01T12:29:40.665Z",
   "entries": [
     {
-      "hash": "e3301d835aeb3491",
-      "track": "Baat Unkahi (feat. Samra Khan)",
-      "artist": "Kaavish",
-      "album": "Baat Unkahi",
+      "hash": "d21484d2b1fb5684",
+      "track": "Ae Ajnabee | Coke Studio Bharat",
+      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
+      "album": "Ae Ajnabee | Coke Studio Bharat",
       "has_synced": true,
       "has_plain": false,
-      "cached_at": "2026-12-20T16:37:58.757Z"
-    },
-    {
-      "hash": "b3a2ecaf00f508b2",
-      "track": "Tere Pyar Main",
-      "artist": "Kaavish",
-      "album": "Gunkali (Original Score)",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T16:38:21.830Z"
-    },
-    {
-      "hash": "3d7e913525fe49bc",
-      "track": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "artist": "Irshad Kamil, Pritam, Kavita Seth, Neeraj Shridhar - Bandhu 2.0 (From \"Cocktail 2\")",
-      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-25T13:33:01.227Z"
-    },
-    {
-      "hash": "ac394dee95f1e355",
-      "track": "Maharani",
-      "artist": "Karun, Lambo Drive, Arpit Bala, GHILDIYAL",
-      "album": "Qabool Hai (Deluxe)",
-      "has_synced": true,
-      "has_plain": true,
-      "cached_at": "2026-12-27T06:37:23.979Z"
+      "cached_at": "2027-01-01T12:29:21.138Z"
     }
   ]
 }
