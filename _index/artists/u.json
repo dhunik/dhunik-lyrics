@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "u",
   "type": "artist",
-  "updated_at": "2027-01-01T10:20:09.021Z",
+  "updated_at": "2027-01-01T10:20:31.316Z",
   "entries": [
     {
       "hash": "6b0dc3aaa8a1520e",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-01T10:20:07.465Z"
+    },
+    {
+      "hash": "ff0fbe78afb7513d",
+      "track": "Yaar Badal Na Jaana",
+      "artist": "Udit Narayan, Alka Yagnik",
+      "album": "Talaash (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T10:20:30.113Z"
     }
   ]
 }
