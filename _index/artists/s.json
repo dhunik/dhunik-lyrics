@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2026-12-31T14:52:09.030Z",
+  "updated_at": "2027-01-01T10:19:56.539Z",
   "entries": [
     {
       "hash": "25ece1d19556e044",
@@ -21,6 +21,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2026-12-31T14:52:07.330Z"
+    },
+    {
+      "hash": "4a4cc24b03bfa120",
+      "track": "Deewani Main Deewani",
+      "artist": "Abhijit, Sadhna Sargam",
+      "album": "Deewani Main Deewani (From \"Mere Jeevan Saathi\")",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T10:19:55.156Z"
     }
   ]
 }
