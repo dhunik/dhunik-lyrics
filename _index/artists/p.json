@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "p",
   "type": "artist",
-  "updated_at": "2026-12-31T04:04:34.110Z",
+  "updated_at": "2027-01-01T19:29:57.945Z",
   "entries": [
     {
-      "hash": "3b79fb7e8873e9da",
-      "track": "Jimmy Jimmy Jimmy Aaja",
-      "artist": "Parvati Khan",
-      "album": "Disco Dancer",
+      "hash": "9bba1d4fe129d638",
+      "track": "Tu Chahiye",
+      "artist": "Pritam, Atif Aslam, Amitabh Bhattacharya",
+      "album": "Pritam, Atif Aslam, Amitabh Bhattacharya",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2026-12-31T04:04:09.009Z"
+      "cached_at": "2027-01-01T19:29:46.235Z"
     }
   ]
 }
