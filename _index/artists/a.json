@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "a",
   "type": "artist",
-  "updated_at": "2027-01-01T19:29:57.948Z",
+  "updated_at": "2027-01-01T19:30:18.039Z",
   "entries": [
     {
       "hash": "9bba1d4fe129d638",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-01T19:29:46.235Z"
+    },
+    {
+      "hash": "fe5de5d54c100bdb",
+      "track": "Tera Rastaa Chhodoon Na",
+      "artist": "Vishal-Shekhar, Amitabh Bhattacharya, Anusha Mani",
+      "album": "Vishal-Shekhar, Amitabh Bhattacharya, Anusha Mani",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-01T19:30:13.698Z"
     }
   ]
 }
