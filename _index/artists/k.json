@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2027-01-02T05:27:57.956Z",
+  "updated_at": "2027-01-02T05:34:05.977Z",
   "entries": [
     {
       "hash": "7bff9578a4a071a5",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-02T05:27:03.660Z"
+    },
+    {
+      "hash": "1ff81403c381e202",
+      "track": "Chilipiga",
+      "artist": "Karthik",
+      "album": "Orange",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:34:03.450Z"
     }
   ]
 }
