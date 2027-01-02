@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-02T05:24:37.875Z",
+  "updated_at": "2027-01-02T05:27:11.186Z",
   "entries": [
     {
       "hash": "bd7ba722d471913a",
@@ -21,6 +21,15 @@
       "has_synced": false,
       "has_plain": true,
       "cached_at": "2027-01-02T05:24:36.587Z"
+    },
+    {
+      "hash": "7bff9578a4a071a5",
+      "track": "Abbo Neeyamma",
+      "artist": "S.P.Balasubramanyam, Kalpana",
+      "album": "Anji",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:27:04.217Z"
     }
   ]
 }
