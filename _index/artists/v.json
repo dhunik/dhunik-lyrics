@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2027-01-02T05:29:49.386Z",
+  "updated_at": "2027-01-02T05:39:58.761Z",
   "entries": [
     {
       "hash": "d0b19726c7e5204a",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-02T05:29:48.225Z"
+    },
+    {
+      "hash": "3e8daf1f1f41a6ff",
+      "track": "Hello Rammante",
+      "artist": "Vijay Prakash, Devan Ekambaram, D. Burns",
+      "album": "Orange",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:39:57.564Z"
     }
   ]
 }
