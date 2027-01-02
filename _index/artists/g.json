@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "g",
   "type": "artist",
-  "updated_at": "2027-01-01T12:18:22.519Z",
+  "updated_at": "2027-01-02T02:27:13.412Z",
   "entries": [
     {
-      "hash": "561bdcc6ae12a9b3",
-      "track": "Tuu",
-      "artist": "Harrdy Sandhu, Rony Ajnali, Gill Machhrai, MixSingh",
-      "album": "Tuu",
+      "hash": "edc1af67be9a52e3",
+      "track": "Shree Hari Stotram",
+      "artist": "G. Gayathri Devi, Saindhavi, Priya, R. Shruti",
+      "album": "Holy Chants On Vishnu And Mahalakshmi",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2027-01-01T12:18:09.308Z"
+      "has_plain": true,
+      "cached_at": "2027-01-02T02:26:59.501Z"
     }
   ]
 }
