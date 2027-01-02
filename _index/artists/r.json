@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "r",
   "type": "artist",
-  "updated_at": "2027-01-01T12:29:40.664Z",
+  "updated_at": "2027-01-02T02:27:13.420Z",
   "entries": [
     {
-      "hash": "d21484d2b1fb5684",
-      "track": "Ae Ajnabee | Coke Studio Bharat",
-      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
-      "album": "Ae Ajnabee | Coke Studio Bharat",
+      "hash": "edc1af67be9a52e3",
+      "track": "Shree Hari Stotram",
+      "artist": "G. Gayathri Devi, Saindhavi, Priya, R. Shruti",
+      "album": "Holy Chants On Vishnu And Mahalakshmi",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2027-01-01T12:29:21.138Z"
+      "has_plain": true,
+      "cached_at": "2027-01-02T02:26:59.501Z"
     }
   ]
 }
