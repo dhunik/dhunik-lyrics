@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-02T05:24:28.040Z",
+  "updated_at": "2027-01-02T05:24:37.875Z",
   "entries": [
     {
       "hash": "bd7ba722d471913a",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-02T05:24:13.672Z"
+    },
+    {
+      "hash": "0ac88c567dcd4d37",
+      "track": "O Sayonara",
+      "artist": "Suraj Santhosh, M M Manasi",
+      "album": "No. 1 Nenokkadine (Original Motion Picture Soundtrack) - EP",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:24:36.587Z"
     }
   ]
 }
