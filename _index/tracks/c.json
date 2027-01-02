@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "c",
   "type": "track",
-  "updated_at": "2026-12-20T16:15:02.427Z",
+  "updated_at": "2027-01-02T05:24:28.037Z",
   "entries": [
     {
-      "hash": "f60b8a70f026c8e6",
-      "track": "Chand Mera Dil - Shreya Ghoshal",
-      "artist": "Amitabh Bhattacharya, Sachin-Jigar, Shreya Ghoshal",
-      "album": "Chand Mera Dil",
+      "hash": "bd7ba722d471913a",
+      "track": "Cheap Thrills",
+      "artist": "Sia",
+      "album": "Cheap Thrills",
       "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2026-12-20T16:12:22.723Z"
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:24:13.672Z"
     }
   ]
 }
