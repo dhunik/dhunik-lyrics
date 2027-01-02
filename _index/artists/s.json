@@ -2,16 +2,16 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-01T19:30:50.188Z",
+  "updated_at": "2027-01-02T05:24:28.040Z",
   "entries": [
     {
-      "hash": "47f39e162d6bdf86",
-      "track": "MAST MAGAN",
-      "artist": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
-      "album": "ARIJIT SINGH, CHINMAYI SRIPADA, SHANKAR-EHSAAN-LOY, AMITABH BHATTACHARYA",
+      "hash": "bd7ba722d471913a",
+      "track": "Cheap Thrills",
+      "artist": "Sia",
+      "album": "Cheap Thrills",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2027-01-01T19:30:28.198Z"
+      "cached_at": "2027-01-02T05:24:13.672Z"
     }
   ]
 }
