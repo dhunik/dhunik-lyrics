@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-02T06:15:04.194Z",
+  "updated_at": "2027-01-02T06:24:06.906Z",
   "entries": [
     {
       "hash": "bd7ba722d471913a",
@@ -39,6 +39,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-02T06:15:02.953Z"
+    },
+    {
+      "hash": "bdd7bf3871910b23",
+      "track": "Maate Vinadhuga",
+      "artist": "Sid Sriram",
+      "album": "Taxiwaala",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-02T06:24:02.639Z"
     }
   ]
 }
