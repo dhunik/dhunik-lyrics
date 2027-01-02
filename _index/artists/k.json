@@ -2,26 +2,8 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2027-01-02T05:27:11.184Z",
+  "updated_at": "2027-01-02T05:27:57.956Z",
   "entries": [
-    {
-      "hash": "d21484d2b1fb5684",
-      "track": "Ae Ajnabee | Coke Studio Bharat",
-      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
-      "album": "Ae Ajnabee | Coke Studio Bharat",
-      "has_synced": true,
-      "has_plain": false,
-      "cached_at": "2027-01-01T12:29:21.138Z"
-    },
-    {
-      "hash": "5963fc00db7c5c17",
-      "track": "Telugu\")",
-      "artist": "G. V. Prakash Kumar, Ken Karunaas, Bhaskarabhatla",
-      "album": "Chamiki (From \"Youth - Telugu\")",
-      "has_synced": false,
-      "has_plain": true,
-      "cached_at": "2027-01-02T04:03:47.318Z"
-    },
     {
       "hash": "7bff9578a4a071a5",
       "track": "Abbo Neeyamma",
@@ -29,7 +11,7 @@
       "album": "Anji",
       "has_synced": true,
       "has_plain": true,
-      "cached_at": "2027-01-02T05:27:04.217Z"
+      "cached_at": "2027-01-02T05:27:03.660Z"
     }
   ]
 }
