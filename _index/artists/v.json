@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "v",
   "type": "artist",
-  "updated_at": "2026-12-20T21:41:07.398Z",
+  "updated_at": "2027-01-02T05:29:47.685Z",
   "entries": [
     {
       "hash": "d0b19726c7e5204a",
@@ -21,6 +21,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2026-12-20T21:41:05.011Z"
+    },
+    {
+      "hash": "05fbc873afb7de92",
+      "track": "Chirunavve Visirave",
+      "artist": "Vijay Prakash",
+      "album": "Prema Kavali (Original Motion Picture Soundtrack)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-02T05:29:46.549Z"
     }
   ]
 }
