@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "k",
   "type": "artist",
-  "updated_at": "2027-01-01T12:29:40.665Z",
+  "updated_at": "2027-01-02T04:03:48.544Z",
   "entries": [
     {
       "hash": "d21484d2b1fb5684",
@@ -12,6 +12,15 @@
       "has_synced": true,
       "has_plain": false,
       "cached_at": "2027-01-01T12:29:21.138Z"
+    },
+    {
+      "hash": "5963fc00db7c5c17",
+      "track": "Telugu\")",
+      "artist": "G. V. Prakash Kumar, Ken Karunaas, Bhaskarabhatla",
+      "album": "Chamiki (From \"Youth - Telugu\")",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2027-01-02T04:03:47.318Z"
     }
   ]
 }
