@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "s",
   "type": "artist",
-  "updated_at": "2027-01-02T05:27:11.186Z",
+  "updated_at": "2027-01-02T06:15:04.194Z",
   "entries": [
     {
       "hash": "bd7ba722d471913a",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-02T05:27:04.217Z"
+    },
+    {
+      "hash": "485690de37b61377",
+      "track": "Ayanam (Mi Amore)",
+      "artist": "Rito Riba, Hansika Pareek, Saaheal",
+      "album": "Ayanam (Mi Amore)",
+      "has_synced": true,
+      "has_plain": true,
+      "cached_at": "2027-01-02T06:15:02.953Z"
     }
   ]
 }
