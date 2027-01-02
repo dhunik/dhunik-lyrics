@@ -2,7 +2,7 @@
   "v": 1,
   "shard": "c",
   "type": "artist",
-  "updated_at": "2027-01-01T19:30:29.643Z",
+  "updated_at": "2027-01-02T06:23:07.039Z",
   "entries": [
     {
       "hash": "e6851e111446773c",
@@ -30,6 +30,15 @@
       "has_synced": true,
       "has_plain": true,
       "cached_at": "2027-01-01T19:30:28.198Z"
+    },
+    {
+      "hash": "05623b0816932fd9",
+      "track": "Jaamurathiri",
+      "artist": "S.P. Balasubrahmanyam, CHITRA",
+      "album": "Kshana Kshanam",
+      "has_synced": false,
+      "has_plain": true,
+      "cached_at": "2027-01-02T06:23:05.768Z"
     }
   ]
 }
